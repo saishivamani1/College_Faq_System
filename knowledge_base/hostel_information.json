@@ -1,0 +1,24 @@
+{
+  "boys_hostel": {
+    "available": true,
+    "features": [
+      "Furnished rooms",
+      "24/7 security",
+      "Wi-Fi",
+      "Common rooms",
+      "Cafeteria",
+      "Laundry"
+    ]
+  },
+  "girls_hostel": {
+    "available": true,
+    "features": [
+      "24/7 CCTV",
+      "Warden",
+      "Medical facilities",
+      "Hygienic mess",
+      "Indoor recreation"
+    ]
+  },
+  "contact": "81 81 057 057 | info@anurag.edu.in"
+}

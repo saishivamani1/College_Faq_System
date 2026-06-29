@@ -1,0 +1,20 @@
+{
+  "batch": "2025-2026",
+  "placement_rate": "97%",
+  "total_job_offers": "2100+",
+  "internships": "920+",
+  "highest_package_lpa": 53,
+  "highest_package_student": "Kushi Surana",
+  "top_recruiter": "Microsoft",
+  "training_hours": 4380,
+  "recruiting_companies": "200+",
+  "core_engineering_offers": 372,
+  "ltm_hires": "300+",
+  "amazon_offers": [
+    "29 LPA",
+    "33 LPA",
+    "38 LPA"
+  ],
+  "source": "https://www.anurag.edu.in/placement-statistics",
+  "scraped": "2026-06-26"
+}

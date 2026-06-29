@@ -1,0 +1,877 @@
+[
+  {
+    "id": "ABT_001",
+    "file": "ABT_001.json",
+    "document": "about-us.md",
+    "category": "Academics",
+    "token_estimate": 136
+  },
+  {
+    "id": "ABT_002",
+    "file": "ABT_002.json",
+    "document": "about-us.md",
+    "category": "Academics",
+    "token_estimate": 126
+  },
+  {
+    "id": "ABT_003",
+    "file": "ABT_003.json",
+    "document": "about-us.md",
+    "category": "Academics",
+    "token_estimate": 113
+  },
+  {
+    "id": "ABT_004",
+    "file": "ABT_004.json",
+    "document": "about-us.md",
+    "category": "Academics",
+    "token_estimate": 145
+  },
+  {
+    "id": "ABT_005",
+    "file": "ABT_005.json",
+    "document": "about-us.md",
+    "category": "Academics",
+    "token_estimate": 78
+  },
+  {
+    "id": "ACA_001",
+    "file": "ACA_001.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 78
+  },
+  {
+    "id": "ACA_002",
+    "file": "ACA_002.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 108
+  },
+  {
+    "id": "ACA_003",
+    "file": "ACA_003.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 121
+  },
+  {
+    "id": "ACA_004",
+    "file": "ACA_004.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 126
+  },
+  {
+    "id": "ACA_005",
+    "file": "ACA_005.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 106
+  },
+  {
+    "id": "ACA_006",
+    "file": "ACA_006.json",
+    "document": "academics.md",
+    "category": "Academics",
+    "token_estimate": 94
+  },
+  {
+    "id": "ACC_001",
+    "file": "ACC_001.json",
+    "document": "accreditations.md",
+    "category": "Academics",
+    "token_estimate": 56
+  },
+  {
+    "id": "ACC_002",
+    "file": "ACC_002.json",
+    "document": "accreditations.md",
+    "category": "Academics",
+    "token_estimate": 117
+  },
+  {
+    "id": "ACC_003",
+    "file": "ACC_003.json",
+    "document": "accreditations.md",
+    "category": "Academics",
+    "token_estimate": 118
+  },
+  {
+    "id": "ACC_004",
+    "file": "ACC_004.json",
+    "document": "accreditations.md",
+    "category": "Academics",
+    "token_estimate": 78
+  },
+  {
+    "id": "HOM_001",
+    "file": "HOM_001.json",
+    "document": "home.md",
+    "category": "Academics",
+    "token_estimate": 148
+  },
+  {
+    "id": "HOM_002",
+    "file": "HOM_002.json",
+    "document": "home.md",
+    "category": "Academics",
+    "token_estimate": 72
+  },
+  {
+    "id": "HOM_003",
+    "file": "HOM_003.json",
+    "document": "home.md",
+    "category": "Academics",
+    "token_estimate": 65
+  },
+  {
+    "id": "PRG_001",
+    "file": "PRG_001.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 72
+  },
+  {
+    "id": "PRG_002",
+    "file": "PRG_002.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 168
+  },
+  {
+    "id": "PRG_003",
+    "file": "PRG_003.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 92
+  },
+  {
+    "id": "PRG_004",
+    "file": "PRG_004.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 84
+  },
+  {
+    "id": "PRG_005",
+    "file": "PRG_005.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 126
+  },
+  {
+    "id": "PRG_006",
+    "file": "PRG_006.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 136
+  },
+  {
+    "id": "PRG_007",
+    "file": "PRG_007.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 128
+  },
+  {
+    "id": "PRG_008",
+    "file": "PRG_008.json",
+    "document": "programs.md",
+    "category": "Academics",
+    "token_estimate": 90
+  },
+  {
+    "id": "ADM_001",
+    "file": "ADM_001.json",
+    "document": "admissions.md",
+    "category": "Admissions",
+    "token_estimate": 76
+  },
+  {
+    "id": "ADM_002",
+    "file": "ADM_002.json",
+    "document": "admissions.md",
+    "category": "Admissions",
+    "token_estimate": 124
+  },
+  {
+    "id": "ADM_003",
+    "file": "ADM_003.json",
+    "document": "admissions.md",
+    "category": "Admissions",
+    "token_estimate": 96
+  },
+  {
+    "id": "ADM_004",
+    "file": "ADM_004.json",
+    "document": "admissions.md",
+    "category": "Admissions",
+    "token_estimate": 100
+  },
+  {
+    "id": "ADM_005",
+    "file": "ADM_005.json",
+    "document": "admissions.md",
+    "category": "Admissions",
+    "token_estimate": 85
+  },
+  {
+    "id": "FEE_001",
+    "file": "FEE_001.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 74
+  },
+  {
+    "id": "FEE_002",
+    "file": "FEE_002.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 148
+  },
+  {
+    "id": "FEE_003",
+    "file": "FEE_003.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 90
+  },
+  {
+    "id": "FEE_004",
+    "file": "FEE_004.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 97
+  },
+  {
+    "id": "FEE_005",
+    "file": "FEE_005.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 76
+  },
+  {
+    "id": "FEE_006",
+    "file": "FEE_006.json",
+    "document": "fees.md",
+    "category": "Admissions",
+    "token_estimate": 66
+  },
+  {
+    "id": "SCH_001",
+    "file": "SCH_001.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 72
+  },
+  {
+    "id": "SCH_002",
+    "file": "SCH_002.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 96
+  },
+  {
+    "id": "SCH_003",
+    "file": "SCH_003.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 89
+  },
+  {
+    "id": "SCH_004",
+    "file": "SCH_004.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 77
+  },
+  {
+    "id": "SCH_005",
+    "file": "SCH_005.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 77
+  },
+  {
+    "id": "SCH_006",
+    "file": "SCH_006.json",
+    "document": "scholarships.md",
+    "category": "Admissions",
+    "token_estimate": 125
+  },
+  {
+    "id": "WHY_001",
+    "file": "WHY_001.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 76
+  },
+  {
+    "id": "WHY_002",
+    "file": "WHY_002.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 86
+  },
+  {
+    "id": "WHY_003",
+    "file": "WHY_003.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 77
+  },
+  {
+    "id": "WHY_004",
+    "file": "WHY_004.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 65
+  },
+  {
+    "id": "WHY_005",
+    "file": "WHY_005.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 128
+  },
+  {
+    "id": "WHY_006",
+    "file": "WHY_006.json",
+    "document": "why-anurag.md",
+    "category": "Admissions",
+    "token_estimate": 52
+  },
+  {
+    "id": "RES_001",
+    "file": "RES_001.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 85
+  },
+  {
+    "id": "RES_002",
+    "file": "RES_002.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 114
+  },
+  {
+    "id": "RES_003",
+    "file": "RES_003.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 113
+  },
+  {
+    "id": "RES_004",
+    "file": "RES_004.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 93
+  },
+  {
+    "id": "RES_005",
+    "file": "RES_005.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 84
+  },
+  {
+    "id": "RES_006",
+    "file": "RES_006.json",
+    "document": "residential-life.md",
+    "category": "Campus",
+    "token_estimate": 68
+  },
+  {
+    "id": "CON_001",
+    "file": "CON_001.json",
+    "document": "contact-us.md",
+    "category": "Contacts",
+    "token_estimate": 54
+  },
+  {
+    "id": "CON_002",
+    "file": "CON_002.json",
+    "document": "contact-us.md",
+    "category": "Contacts",
+    "token_estimate": 61
+  },
+  {
+    "id": "CON_003",
+    "file": "CON_003.json",
+    "document": "contact-us.md",
+    "category": "Contacts",
+    "token_estimate": 90
+  },
+  {
+    "id": "DAG_001",
+    "file": "DAG_001.json",
+    "document": "dept-agriculture.md",
+    "category": "Departments",
+    "token_estimate": 66
+  },
+  {
+    "id": "DAG_002",
+    "file": "DAG_002.json",
+    "document": "dept-agriculture.md",
+    "category": "Departments",
+    "token_estimate": 110
+  },
+  {
+    "id": "DAG_003",
+    "file": "DAG_003.json",
+    "document": "dept-agriculture.md",
+    "category": "Departments",
+    "token_estimate": 72
+  },
+  {
+    "id": "DAG_004",
+    "file": "DAG_004.json",
+    "document": "dept-agriculture.md",
+    "category": "Departments",
+    "token_estimate": 73
+  },
+  {
+    "id": "DAI_001",
+    "file": "DAI_001.json",
+    "document": "dept-aiml.md",
+    "category": "Departments",
+    "token_estimate": 101
+  },
+  {
+    "id": "DAI_002",
+    "file": "DAI_002.json",
+    "document": "dept-aiml.md",
+    "category": "Departments",
+    "token_estimate": 153
+  },
+  {
+    "id": "DAI_003",
+    "file": "DAI_003.json",
+    "document": "dept-aiml.md",
+    "category": "Departments",
+    "token_estimate": 69
+  },
+  {
+    "id": "DAI_004",
+    "file": "DAI_004.json",
+    "document": "dept-aiml.md",
+    "category": "Departments",
+    "token_estimate": 84
+  },
+  {
+    "id": "DAI_005",
+    "file": "DAI_005.json",
+    "document": "dept-aiml.md",
+    "category": "Departments",
+    "token_estimate": 45
+  },
+  {
+    "id": "DCV_001",
+    "file": "DCV_001.json",
+    "document": "dept-civil.md",
+    "category": "Departments",
+    "token_estimate": 60
+  },
+  {
+    "id": "DCV_002",
+    "file": "DCV_002.json",
+    "document": "dept-civil.md",
+    "category": "Departments",
+    "token_estimate": 128
+  },
+  {
+    "id": "DCV_003",
+    "file": "DCV_003.json",
+    "document": "dept-civil.md",
+    "category": "Departments",
+    "token_estimate": 73
+  },
+  {
+    "id": "DCV_004",
+    "file": "DCV_004.json",
+    "document": "dept-civil.md",
+    "category": "Departments",
+    "token_estimate": 34
+  },
+  {
+    "id": "DCS_001",
+    "file": "DCS_001.json",
+    "document": "dept-cse.md",
+    "category": "Departments",
+    "token_estimate": 96
+  },
+  {
+    "id": "DCS_002",
+    "file": "DCS_002.json",
+    "document": "dept-cse.md",
+    "category": "Departments",
+    "token_estimate": 144
+  },
+  {
+    "id": "DCS_003",
+    "file": "DCS_003.json",
+    "document": "dept-cse.md",
+    "category": "Departments",
+    "token_estimate": 137
+  },
+  {
+    "id": "DCS_004",
+    "file": "DCS_004.json",
+    "document": "dept-cse.md",
+    "category": "Departments",
+    "token_estimate": 92
+  },
+  {
+    "id": "DCS_005",
+    "file": "DCS_005.json",
+    "document": "dept-cse.md",
+    "category": "Departments",
+    "token_estimate": 38
+  },
+  {
+    "id": "DCE_001",
+    "file": "DCE_001.json",
+    "document": "dept-ece.md",
+    "category": "Departments",
+    "token_estimate": 78
+  },
+  {
+    "id": "DCE_002",
+    "file": "DCE_002.json",
+    "document": "dept-ece.md",
+    "category": "Departments",
+    "token_estimate": 149
+  },
+  {
+    "id": "DCE_003",
+    "file": "DCE_003.json",
+    "document": "dept-ece.md",
+    "category": "Departments",
+    "token_estimate": 72
+  },
+  {
+    "id": "DCE_004",
+    "file": "DCE_004.json",
+    "document": "dept-ece.md",
+    "category": "Departments",
+    "token_estimate": 68
+  },
+  {
+    "id": "DEE_001",
+    "file": "DEE_001.json",
+    "document": "dept-eee.md",
+    "category": "Departments",
+    "token_estimate": 77
+  },
+  {
+    "id": "DEE_002",
+    "file": "DEE_002.json",
+    "document": "dept-eee.md",
+    "category": "Departments",
+    "token_estimate": 114
+  },
+  {
+    "id": "DEE_003",
+    "file": "DEE_003.json",
+    "document": "dept-eee.md",
+    "category": "Departments",
+    "token_estimate": 56
+  },
+  {
+    "id": "DEE_004",
+    "file": "DEE_004.json",
+    "document": "dept-eee.md",
+    "category": "Departments",
+    "token_estimate": 69
+  },
+  {
+    "id": "DIT_001",
+    "file": "DIT_001.json",
+    "document": "dept-it.md",
+    "category": "Departments",
+    "token_estimate": 64
+  },
+  {
+    "id": "DIT_002",
+    "file": "DIT_002.json",
+    "document": "dept-it.md",
+    "category": "Departments",
+    "token_estimate": 118
+  },
+  {
+    "id": "DIT_003",
+    "file": "DIT_003.json",
+    "document": "dept-it.md",
+    "category": "Departments",
+    "token_estimate": 64
+  },
+  {
+    "id": "DMG_001",
+    "file": "DMG_001.json",
+    "document": "dept-management.md",
+    "category": "Departments",
+    "token_estimate": 69
+  },
+  {
+    "id": "DMG_002",
+    "file": "DMG_002.json",
+    "document": "dept-management.md",
+    "category": "Departments",
+    "token_estimate": 116
+  },
+  {
+    "id": "DMG_003",
+    "file": "DMG_003.json",
+    "document": "dept-management.md",
+    "category": "Departments",
+    "token_estimate": 82
+  },
+  {
+    "id": "DMG_004",
+    "file": "DMG_004.json",
+    "document": "dept-management.md",
+    "category": "Departments",
+    "token_estimate": 80
+  },
+  {
+    "id": "DMC_001",
+    "file": "DMC_001.json",
+    "document": "dept-mechanical.md",
+    "category": "Departments",
+    "token_estimate": 64
+  },
+  {
+    "id": "DMC_002",
+    "file": "DMC_002.json",
+    "document": "dept-mechanical.md",
+    "category": "Departments",
+    "token_estimate": 118
+  },
+  {
+    "id": "DMC_003",
+    "file": "DMC_003.json",
+    "document": "dept-mechanical.md",
+    "category": "Departments",
+    "token_estimate": 66
+  },
+  {
+    "id": "DMC_004",
+    "file": "DMC_004.json",
+    "document": "dept-mechanical.md",
+    "category": "Departments",
+    "token_estimate": 64
+  },
+  {
+    "id": "DPH_001",
+    "file": "DPH_001.json",
+    "document": "dept-pharmacy.md",
+    "category": "Departments",
+    "token_estimate": 70
+  },
+  {
+    "id": "DPH_002",
+    "file": "DPH_002.json",
+    "document": "dept-pharmacy.md",
+    "category": "Departments",
+    "token_estimate": 156
+  },
+  {
+    "id": "DPH_003",
+    "file": "DPH_003.json",
+    "document": "dept-pharmacy.md",
+    "category": "Departments",
+    "token_estimate": 69
+  },
+  {
+    "id": "DPH_004",
+    "file": "DPH_004.json",
+    "document": "dept-pharmacy.md",
+    "category": "Departments",
+    "token_estimate": 76
+  },
+  {
+    "id": "PLC_001",
+    "file": "PLC_001.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 105
+  },
+  {
+    "id": "PLC_002",
+    "file": "PLC_002.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 142
+  },
+  {
+    "id": "PLC_003",
+    "file": "PLC_003.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 128
+  },
+  {
+    "id": "PLC_004",
+    "file": "PLC_004.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 138
+  },
+  {
+    "id": "PLC_005",
+    "file": "PLC_005.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 165
+  },
+  {
+    "id": "PLC_006",
+    "file": "PLC_006.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 81
+  },
+  {
+    "id": "PLC_007",
+    "file": "PLC_007.json",
+    "document": "placements.md",
+    "category": "Placements",
+    "token_estimate": 60
+  },
+  {
+    "id": "POL_001",
+    "file": "POL_001.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 82
+  },
+  {
+    "id": "POL_002",
+    "file": "POL_002.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 100
+  },
+  {
+    "id": "POL_003",
+    "file": "POL_003.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 80
+  },
+  {
+    "id": "POL_004",
+    "file": "POL_004.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 82
+  },
+  {
+    "id": "POL_005",
+    "file": "POL_005.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 152
+  },
+  {
+    "id": "POL_006",
+    "file": "POL_006.json",
+    "document": "policies.md",
+    "category": "Policies",
+    "token_estimate": 89
+  },
+  {
+    "id": "RSC_001",
+    "file": "RSC_001.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 97
+  },
+  {
+    "id": "RSC_002",
+    "file": "RSC_002.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 94
+  },
+  {
+    "id": "RSC_003",
+    "file": "RSC_003.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 173
+  },
+  {
+    "id": "RSC_004",
+    "file": "RSC_004.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 84
+  },
+  {
+    "id": "RSC_005",
+    "file": "RSC_005.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 97
+  },
+  {
+    "id": "RSC_006",
+    "file": "RSC_006.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 90
+  },
+  {
+    "id": "RSC_007",
+    "file": "RSC_007.json",
+    "document": "research.md",
+    "category": "Research",
+    "token_estimate": 105
+  },
+  {
+    "id": "STS_001",
+    "file": "STS_001.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 96
+  },
+  {
+    "id": "STS_002",
+    "file": "STS_002.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 106
+  },
+  {
+    "id": "STS_003",
+    "file": "STS_003.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 114
+  },
+  {
+    "id": "STS_004",
+    "file": "STS_004.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 70
+  },
+  {
+    "id": "STS_005",
+    "file": "STS_005.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 85
+  },
+  {
+    "id": "STS_006",
+    "file": "STS_006.json",
+    "document": "student-services.md",
+    "category": "Student Services",
+    "token_estimate": 110
+  }
+]

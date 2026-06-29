@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Electronics & Communication Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Electronics & Communication Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What is the intake capacity of the Electronics & Communication Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Does Electronics & Communication Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What are the placement opportunities for Electronics & Communication Engineering students?",
+    "answer": "Students from Electronics & Communication Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Who are the top recruiters for Electronics & Communication Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Is Electronics & Communication Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Electronics & Communication Engineering is a strong choice.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What is the fee for B.Tech in Electronics & Communication Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Are there research opportunities in Electronics & Communication Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Electronics & Communication Engineering.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What software/tools are taught in Electronics & Communication Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Does the Electronics & Communication Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Agriculture department offer?",
+    "answer": "B.Tech and M.Tech programs in Agriculture are offered. Check programs.md for full details.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What is the intake capacity of the Agriculture department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Does Agriculture department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What are the placement opportunities for Agriculture students?",
+    "answer": "Students from Agriculture are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Who are the top recruiters for Agriculture graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Is Agriculture a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Agriculture is a strong choice.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What is the fee for B.Tech in Agriculture?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Are there research opportunities in Agriculture?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Agriculture.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What software/tools are taught in Agriculture?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Does the Agriculture department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  }
+]

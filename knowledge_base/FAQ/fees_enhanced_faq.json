@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What is the B.Tech fee at Anurag University?",
+    "answer": "Fee structure varies by program and year. Visit the official fee structure page or contact the admissions office.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is there an instalment option for fee payment?",
+    "answer": "Yes, fees can typically be paid in instalments. Confirm current policy with the finance office.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What is the hostel fee at Anurag University?",
+    "answer": "Hostel fees include room, food, and amenities. Contact hostel office for current year rates.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Are there any hidden charges beyond tuition?",
+    "answer": "Additional charges may include examination fee, lab fee, library fee, and transport. Check the full fee structure.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Can fees be paid online?",
+    "answer": "Yes, fee payment can be done online through the university portal.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What is the application fee for Anurag University?",
+    "answer": "Application fee is mentioned on the admissions portal at admissions.anurag.edu.in.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is there a fee concession for meritorious students?",
+    "answer": "Yes, scholarships and fee waivers are available for merit and economically weaker students.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What happens if I miss the fee payment deadline?",
+    "answer": "Late payment may attract a fine. Contact the finance department for extensions.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Does the fee include transport?",
+    "answer": "Transport is usually charged separately. Check the transport fee schedule.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is fee refundable if I withdraw admission?",
+    "answer": "Refund policy applies as per AICTE and university norms. Contact admissions for details.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  }
+]

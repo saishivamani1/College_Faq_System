@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (never commit secrets)
+.env
+
+# Vector store (large binary files)
+vector_db/
+
+# Logs
+logs/
+
+# HuggingFace model cache
+.cache/
+*.bin
+*.safetensors
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# pytest cache
+.pytest_cache/
+.coverage
+htmlcov/

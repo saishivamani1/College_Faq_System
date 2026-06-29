@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Mechanical Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Mechanical Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What is the intake capacity of the Mechanical Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Does Mechanical Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What are the placement opportunities for Mechanical Engineering students?",
+    "answer": "Students from Mechanical Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Who are the top recruiters for Mechanical Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Is Mechanical Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Mechanical Engineering is a strong choice.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What is the fee for B.Tech in Mechanical Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Are there research opportunities in Mechanical Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Mechanical Engineering.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What software/tools are taught in Mechanical Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Does the Mechanical Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  }
+]

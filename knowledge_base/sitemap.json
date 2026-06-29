@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://www.anurag.edu.in/",
+    "title": "Anurag University \u2014 Home",
+    "category": "Academics",
+    "filename": "home.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/about-us",
+    "title": "About Anurag University \u2014 Vision, Mission & Leadership",
+    "category": "Academics",
+    "filename": "about-us.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/admissions",
+    "title": "Admissions at Anurag University 2026\u201327",
+    "category": "Admissions",
+    "filename": "admissions.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/fees",
+    "title": "Fee Structure 2026\u201327 \u2014 Anurag University",
+    "category": "Admissions",
+    "filename": "fees.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/scholarships",
+    "title": "Scholarships at Anurag University \u2014 Up to 100% Fee Waiver",
+    "category": "Admissions",
+    "filename": "scholarships.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/programs",
+    "title": "All Programs \u2014 Anurag University (70+ Degrees)",
+    "category": "Academics",
+    "filename": "programs.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/placements",
+    "title": "Placements at Anurag University \u2014 Career Services",
+    "category": "Placements",
+    "filename": "placements.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/research",
+    "title": "Research & Innovation \u2014 Anurag University",
+    "category": "Research",
+    "filename": "research.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/residential-life",
+    "title": "Campus Life & Residential Facilities \u2014 Anurag University",
+    "category": "Campus",
+    "filename": "residential-life.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/current-students",
+    "title": "Student Services & Welfare \u2014 Anurag University",
+    "category": "Student_Services",
+    "filename": "student-services.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/policies",
+    "title": "University Policies, Statutes & Regulations \u2014 Anurag University",
+    "category": "Policies",
+    "filename": "policies.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/contact-us",
+    "title": "Contact Anurag University \u2014 Offices & Departments",
+    "category": "Contacts",
+    "filename": "contact-us.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/school/engineering",
+    "title": "Department of Computer Science Engineering (CSE) \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-cse.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-artificial-intelligence-ai-and-ml",
+    "title": "Department of Artificial Intelligence & Machine Learning (AI/ML) \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-aiml.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-electronics-and-communication-engineering",
+    "title": "Department of Electronics & Communication Engineering (ECE) \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-ece.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-electrical-and-electronics-engineering",
+    "title": "Department of Electrical & Electronics Engineering (EEE) \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-eee.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-mechanical-engineering",
+    "title": "Department of Mechanical Engineering \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-mechanical.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-civil-engineering",
+    "title": "Department of Civil Engineering \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-civil.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/program/b-tech-in-information-technology",
+    "title": "Department of Information Technology (IT) \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-it.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/school/pharmacy",
+    "title": "School of Pharmacy \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-pharmacy.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/school/management",
+    "title": "School of Management \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-management.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/school/agriculture",
+    "title": "School of Agriculture \u2014 Anurag University",
+    "category": "Departments",
+    "filename": "dept-agriculture.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/accreditations",
+    "title": "Accreditations & Rankings \u2014 Anurag University",
+    "category": "Academics",
+    "filename": "accreditations.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/academics",
+    "title": "Academic Experience at Anurag University",
+    "category": "Academics",
+    "filename": "academics.md"
+  },
+  {
+    "url": "https://www.anurag.edu.in/why-anurag",
+    "title": "Why Choose Anurag University",
+    "category": "Admissions",
+    "filename": "why-anurag.md"
+  }
+]

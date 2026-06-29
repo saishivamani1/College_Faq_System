@@ -1,0 +1,65 @@
+[
+  {
+    "question": "What is the anti-ragging policy at Anurag University?",
+    "answer": "Anurag University has a strict zero-tolerance anti-ragging policy with a dedicated committee and helpline.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What is the dress code at Anurag University?",
+    "answer": "Students must follow the university dress code. Formal/smart casual attire is generally expected in academic areas.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What are the rules for mobile phones on campus?",
+    "answer": "Mobile phone usage is restricted in classrooms and labs. Check the student handbook for full policy.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What happens if a student is caught cheating in exams?",
+    "answer": "Strict action including cancellation of exam, suspension, or rustication as per the examination misconduct policy.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "Is there a grievance redressal system at Anurag?",
+    "answer": "Yes, the university has a student grievance redressal committee for addressing academic and non-academic complaints.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What is the library policy for borrowing books?",
+    "answer": "Students can borrow books as per library rules. Check library timings and borrowing limits.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "Does Anurag University have an IQAC?",
+    "answer": "Yes, the Internal Quality Assurance Cell (IQAC) ensures quality standards across all university activities.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  }
+]

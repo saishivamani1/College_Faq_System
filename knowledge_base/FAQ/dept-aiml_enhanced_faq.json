@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the AI & Machine Learning department offer?",
+    "answer": "B.Tech and M.Tech programs in AI & Machine Learning are offered. Check programs.md for full details.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What is the intake capacity of the AI & Machine Learning department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Does AI & Machine Learning department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What are the placement opportunities for AI & Machine Learning students?",
+    "answer": "Students from AI & Machine Learning are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Who are the top recruiters for AI & Machine Learning graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Is AI & Machine Learning a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, AI & Machine Learning is a strong choice.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What is the fee for B.Tech in AI & Machine Learning?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Are there research opportunities in AI & Machine Learning?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in AI & Machine Learning.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What software/tools are taught in AI & Machine Learning?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Does the AI & Machine Learning department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  }
+]

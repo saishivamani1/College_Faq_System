@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-06-26",
+  "version": "2.0",
+  "summary": {
+    "total_documents": 25,
+    "total_chunks": 125,
+    "total_issues": 0,
+    "status": "PASS"
+  },
+  "checks": {
+    "duplicate_chunk_ids": 0,
+    "empty_chunks": 0,
+    "tiny_chunks": 0,
+    "oversized_chunks": 0,
+    "missing_source_url": 0,
+    "missing_headings": 0,
+    "missing_frontmatter_url": 0
+  },
+  "issues": [],
+  "token_distribution": {
+    "min": 34,
+    "max": 173,
+    "avg": 94.8,
+    "chunks_under_100_tokens": 79,
+    "chunks_100_300_tokens": 46,
+    "chunks_300_600_tokens": 0,
+    "chunks_600_800_tokens": 0,
+    "chunks_over_800_tokens": 0
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "university": "Anurag University",
+  "location": "Venkatapur, Hyderabad, Telangana – 500088",
+  "established": 2010,
+  "type": "Private Deemed University",
+  "accreditations": [
+    "NAAC A+",
+    "NBA",
+    "UGC",
+    "PCI",
+    "MCI"
+  ],
+  "schools": 7,
+  "programs": "70+",
+  "alumni": "35000+",
+  "leadership": [
+    {
+      "name": "Dr. U.B. Desai",
+      "role": "Chancellor"
+    },
+    {
+      "name": "Dr. P. Rajeshwar Reddy",
+      "role": "Chairman, GECT"
+    },
+    {
+      "name": "Dr. Archana Mantri",
+      "role": "Vice Chancellor"
+    },
+    {
+      "name": "Mrs. S. Neelima",
+      "role": "CEO"
+    }
+  ],
+  "departments": [
+    {
+      "name": "Computer Science Engineering",
+      "code": "CSE",
+      "programs": [
+        "B.Tech CSE",
+        "B.Tech CSE (Data Science)",
+        "B.Tech CSE (Cyber Security)",
+        "M.Tech CS",
+        "M.Tech Cyber Security",
+        "M.Tech Data Science",
+        "Ph.D CS"
+      ],
+      "labs": [
+        "IBM Lab",
+        "Microsoft Technology Lab",
+        "Oracle Lab",
+        "AWS Lab",
+        "Cybersecurity Lab",
+        "Data Science Lab"
+      ],
+      "placements": {
+        "highest_lpa": 53,
+        "company": "Microsoft",
+        "graduate": "Kushi Surana"
+      },
+      "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+    },
+    {
+      "name": "AI & Machine Learning",
+      "code": "AIML",
+      "programs": [
+        "B.Tech AI & ML",
+        "M.Tech AI",
+        "Ph.D AI"
+      ],
+      "labs": [
+        "AI Research Lab",
+        "Deep Learning Lab",
+        "NLP Lab"
+      ],
+      "placements": {
+        "top_recruiters": [
+          "Google",
+          "Microsoft",
+          "Amazon"
+        ]
+      },
+      "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+    },
+    {
+      "name": "Electronics & Communication Engineering",
+      "code": "ECE",
+      "programs": [
+        "B.Tech ECE",
+        "M.Tech ECE",
+        "Ph.D ECE"
+      ],
+      "labs": [
+        "VLSI Lab",
+        "Embedded Systems Lab",
+        "Signal Processing Lab"
+      ],
+      "placements": {
+        "top_recruiters": [
+          "Texas Instruments",
+          "Qualcomm",
+          "Infosys"
+        ]
+      },
+      "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+    },
+    {
+      "name": "Electrical & Electronics Engineering",
+      "code": "EEE",
+      "programs": [
+        "B.Tech EEE",
+        "M.Tech Power Systems",
+        "Ph.D EEE"
+      ],
+      "labs": [
+        "Power Systems Lab",
+        "Control Systems Lab",
+        "Renewable Energy Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+    },
+    {
+      "name": "Information Technology",
+      "code": "IT",
+      "programs": [
+        "B.Tech IT",
+        "M.Tech IT",
+        "Ph.D IT"
+      ],
+      "labs": [
+        "AWS Lab",
+        "Azure Lab",
+        "Google Cloud Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/engineering/it"
+    },
+    {
+      "name": "Civil Engineering",
+      "code": "Civil",
+      "programs": [
+        "B.Tech Civil",
+        "M.Tech Structural Engineering"
+      ],
+      "labs": [
+        "Structural Lab",
+        "Geo-technical Lab",
+        "Surveying Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "code": "Mech",
+      "programs": [
+        "B.Tech Mechanical",
+        "M.Tech Manufacturing",
+        "Ph.D Mechanical"
+      ],
+      "labs": [
+        "CAD/CAM Lab",
+        "Fluid Mechanics Lab",
+        "Thermal Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+    },
+    {
+      "name": "Management",
+      "code": "MBA",
+      "programs": [
+        "MBA Business Administration",
+        "MBA Business Analytics",
+        "Ph.D Management"
+      ],
+      "labs": [
+        "Business Analytics Lab",
+        "Bloomberg Terminal"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/management"
+    },
+    {
+      "name": "Pharmacy",
+      "code": "Pharm",
+      "programs": [
+        "B.Pharm",
+        "M.Pharm",
+        "Ph.D Pharmacy"
+      ],
+      "labs": [
+        "Pharmaceutics Lab",
+        "Pharmacology Lab",
+        "Drug Analysis Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/pharmacy"
+    },
+    {
+      "name": "Agriculture",
+      "code": "Agri",
+      "programs": [
+        "B.Sc Agriculture"
+      ],
+      "labs": [
+        "Agronomy Lab",
+        "Soil Science Lab",
+        "Crop Production Lab"
+      ],
+      "source_url": "https://www.anurag.edu.in/school/agriculture"
+    }
+  ],
+  "placements": {
+    "rate": "97%",
+    "highest_package_lpa": 53,
+    "total_offers": "2100+",
+    "internships": "920+",
+    "companies": "200+",
+    "training_hours": 4380,
+    "top_recruiters": [
+      "Microsoft",
+      "Amazon",
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "LTIMindtree",
+      "Cognizant",
+      "Deloitte"
+    ]
+  },
+  "admissions": {
+    "portal": "https://admissions.anurag.edu.in/",
+    "toll_free": "81 81 057 057",
+    "email": "info@anurag.edu.in",
+    "accepted_exams": [
+      "JEE Main",
+      "TS EAMCET",
+      "AP EAMCET",
+      "AnuragCET",
+      "CAT",
+      "MAT",
+      "XAT",
+      "CMAT",
+      "TS ICET"
+    ]
+  },
+  "research": {
+    "centers": [
+      "AI Research Center",
+      "Pharmacy Research Center",
+      "Agriculture Research Center",
+      "Engineering Research Center"
+    ],
+    "funded_by": [
+      "DST",
+      "AICTE",
+      "Industry Partners"
+    ],
+    "phd_programs": true
+  },
+  "campus": {
+    "hostels": {
+      "boys": true,
+      "girls": true,
+      "amenities": [
+        "Wi-Fi",
+        "Canteen",
+        "24x7 Security"
+      ]
+    },
+    "sports": [
+      "Cricket",
+      "Basketball",
+      "Badminton",
+      "Volleyball",
+      "Football",
+      "Gymnasium"
+    ],
+    "transport": {
+      "routes": "Multiple routes across Hyderabad"
+    },
+    "library": {
+      "type": "Central Digital Library",
+      "access": "e-journals, e-books, physical books"
+    }
+  },
+  "entities": {
+    "nodes": [
+      {
+        "id": "university",
+        "label": "Anurag University",
+        "type": "Institution"
+      },
+      {
+        "id": "dept_cse",
+        "label": "CSE Department",
+        "type": "Department"
+      },
+      {
+        "id": "dept_aiml",
+        "label": "AI & ML Department",
+        "type": "Department"
+      },
+      {
+        "id": "dept_ece",
+        "label": "ECE Department",
+        "type": "Department"
+      },
+      {
+        "id": "dept_mba",
+        "label": "Management Department",
+        "type": "Department"
+      },
+      {
+        "id": "dept_pharm",
+        "label": "Pharmacy Department",
+        "type": "Department"
+      },
+      {
+        "id": "placements",
+        "label": "Placement Cell",
+        "type": "Service"
+      },
+      {
+        "id": "admissions",
+        "label": "Admissions Office",
+        "type": "Service"
+      },
+      {
+        "id": "research",
+        "label": "Research Centers",
+        "type": "Service"
+      },
+      {
+        "id": "campus",
+        "label": "Campus Facilities",
+        "type": "Facility"
+      },
+      {
+        "id": "library",
+        "label": "Central Library",
+        "type": "Facility"
+      },
+      {
+        "id": "microsoft",
+        "label": "Microsoft",
+        "type": "Recruiter"
+      },
+      {
+        "id": "amazon",
+        "label": "Amazon",
+        "type": "Recruiter"
+      },
+      {
+        "id": "naac",
+        "label": "NAAC A+",
+        "type": "Accreditation"
+      }
+    ],
+    "edges": [
+      {
+        "from": "university",
+        "to": "dept_cse",
+        "relation": "HAS_DEPARTMENT"
+      },
+      {
+        "from": "university",
+        "to": "dept_aiml",
+        "relation": "HAS_DEPARTMENT"
+      },
+      {
+        "from": "university",
+        "to": "dept_ece",
+        "relation": "HAS_DEPARTMENT"
+      },
+      {
+        "from": "university",
+        "to": "dept_mba",
+        "relation": "HAS_DEPARTMENT"
+      },
+      {
+        "from": "university",
+        "to": "dept_pharm",
+        "relation": "HAS_DEPARTMENT"
+      },
+      {
+        "from": "university",
+        "to": "placements",
+        "relation": "HAS_SERVICE"
+      },
+      {
+        "from": "university",
+        "to": "admissions",
+        "relation": "HAS_SERVICE"
+      },
+      {
+        "from": "university",
+        "to": "research",
+        "relation": "HAS_SERVICE"
+      },
+      {
+        "from": "university",
+        "to": "campus",
+        "relation": "HAS_FACILITY"
+      },
+      {
+        "from": "campus",
+        "to": "library",
+        "relation": "INCLUDES"
+      },
+      {
+        "from": "placements",
+        "to": "microsoft",
+        "relation": "RECRUITER"
+      },
+      {
+        "from": "placements",
+        "to": "amazon",
+        "relation": "RECRUITER"
+      },
+      {
+        "from": "university",
+        "to": "naac",
+        "relation": "ACCREDITED_BY"
+      },
+      {
+        "from": "dept_cse",
+        "to": "placements",
+        "relation": "FEEDS_INTO"
+      },
+      {
+        "from": "dept_aiml",
+        "to": "placements",
+        "relation": "FEEDS_INTO"
+      },
+      {
+        "from": "dept_cse",
+        "to": "research",
+        "relation": "CONTRIBUTES_TO"
+      }
+    ]
+  }
+}

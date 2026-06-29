@@ -1,0 +1,36 @@
+{
+  "school_of_engineering": [
+    "CSE",
+    "AI & ML",
+    "Data Science",
+    "Cyber Security",
+    "IT",
+    "ECE",
+    "EEE",
+    "Mechanical",
+    "Civil"
+  ],
+  "school_of_management": [
+    "MBA",
+    "BBA",
+    "Business Analytics"
+  ],
+  "school_of_pharmacy": [
+    "B.Pharm",
+    "M.Pharm (Pharmaceutics)",
+    "M.Pharm (Pharmacology)",
+    "M.Pharm (Pharmaceutical Analysis)",
+    "M.Pharm (Industrial Pharmacy)"
+  ],
+  "school_of_agriculture": [
+    "B.Sc Agriculture"
+  ],
+  "school_of_nursing": [
+    "B.Sc Nursing",
+    "GNM Diploma"
+  ],
+  "school_of_medical_science": [],
+  "school_of_international_studies": [],
+  "total_schools": 7,
+  "total_programs": "70+"
+}

@@ -1,0 +1,44 @@
+# ============================================================
+# College RAG — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# For GPU support, first install the appropriate torch wheel:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+# ============================================================
+
+# ---- Core Framework ----------------------------------------
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.3
+
+# ---- Vector Store ------------------------------------------
+chromadb>=0.5.0
+
+# ---- Embeddings & Reranking --------------------------------
+sentence-transformers>=3.0.0
+
+# ---- Hugging Face LLM --------------------------------------
+transformers>=4.41.0
+accelerate>=0.30.0
+tokenizers>=0.19.0
+
+# ---- PyTorch (CPU fallback — override with GPU wheel above) -
+torch>=2.2.0
+
+# ---- PDF Parsing -------------------------------------------
+pypdf>=4.0.0
+
+# ---- Settings & Validation ---------------------------------
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# ---- Terminal UI -------------------------------------------
+rich>=13.7.0
+
+# ---- Testing -----------------------------------------------
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# ---- Optional: quantisation (uncomment for 4-bit inference) -
+# bitsandbytes>=0.43.0   # Linux / CUDA only

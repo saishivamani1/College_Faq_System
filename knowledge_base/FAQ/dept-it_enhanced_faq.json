@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Information Technology department offer?",
+    "answer": "B.Tech and M.Tech programs in Information Technology are offered. Check programs.md for full details.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What is the intake capacity of the Information Technology department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Does Information Technology department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What are the placement opportunities for Information Technology students?",
+    "answer": "Students from Information Technology are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Who are the top recruiters for Information Technology graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Is Information Technology a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Information Technology is a strong choice.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What is the fee for B.Tech in Information Technology?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Are there research opportunities in Information Technology?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Information Technology.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What software/tools are taught in Information Technology?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Does the Information Technology department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  }
+]

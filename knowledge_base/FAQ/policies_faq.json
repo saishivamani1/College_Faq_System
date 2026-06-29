@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the attendance policy at Anurag University?",
+    "answer": "Minimum 75% attendance is required to be eligible for examinations.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What are the exam rules at Anurag University?",
+    "answer": "Exams are conducted as per the academic calendar. Malpractice results in disqualification.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What is the code of conduct for students?",
+    "answer": "Students must adhere to the university's code of conduct covering academics, behavior, and campus rules.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "Does Anurag University have an anti-ragging policy?",
+    "answer": "Yes, as per UGC and Supreme Court guidelines, with strict penalties for violations.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What is the examination fee policy?",
+    "answer": "Examination fees are included in the annual fee structure. Late fee applies for delayed payment.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  }
+]

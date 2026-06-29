@@ -1,0 +1,9 @@
+{
+  "internal_assessment_marks": 30,
+  "semester_end_exam_marks": 70,
+  "total_marks": 100,
+  "passing_criteria": "Minimum 40% in each component",
+  "attendance_for_exam": "Minimum 75%",
+  "supplementary_exams": true,
+  "revaluation": true
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "question": "What is the minimum attendance required at Anurag University?",
+    "answer": "Minimum 75% attendance is required. Students below this are not allowed to appear in semester-end exams.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.98,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "How is CGPA calculated at Anurag University?",
+    "answer": "On a 10-point scale: O(10), A+(9), A(8), B+(7), B(6), C(5). Failing marks get 0 grade points.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What is the passing mark in each subject?",
+    "answer": "You need minimum 40% in each component (internal assessment and semester-end exam) separately.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "When are semester exams held at Anurag University?",
+    "answer": "Odd semester exams in November-December, even semester exams in May-June.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Can I reapply for re-valuation of my answer sheet?",
+    "answer": "Yes, re-valuation facility is available on request after results are declared.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What happens if I fail a subject?",
+    "answer": "Supplementary examinations are held for students who fail. You can reappear to clear backlogs.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "How many internal marks are there?",
+    "answer": "30 marks for internal assessment (two internal exams + assignments), 70 marks for semester-end exam.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Does Anurag University follow CBCS?",
+    "answer": "Yes, Choice-Based Credit System (CBCS) is followed with elective subjects for specialization.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Are industry internships mandatory?",
+    "answer": "Yes, industry internship/project is mandatory as part of the curriculum.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Does the university have digital library access?",
+    "answer": "Yes, DELNET/INFLIBNET digital library access, Coursera, NPTEL, and a Learning Management System are available.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What platforms does Anurag use for online learning?",
+    "answer": "Coursera, NPTEL, and the university's own Learning Management System (LMS).",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What is the academic calendar structure?",
+    "answer": "Two semesters per year: odd (July/Aug to Nov/Dec) and even (Jan to May/Jun).",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  }
+]

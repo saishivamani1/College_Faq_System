@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Computer Science & Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Computer Science & Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What is the intake capacity of the Computer Science & Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Does Computer Science & Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What are the placement opportunities for Computer Science & Engineering students?",
+    "answer": "Students from Computer Science & Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Who are the top recruiters for Computer Science & Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Is Computer Science & Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Computer Science & Engineering is a strong choice.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What is the fee for B.Tech in Computer Science & Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Are there research opportunities in Computer Science & Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Computer Science & Engineering.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What software/tools are taught in Computer Science & Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Does the Computer Science & Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  }
+]

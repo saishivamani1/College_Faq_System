@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "upgraded_at": "2026-06-26",
+  "previous_version": "1.1",
+  "enhancements": [
+    "Semantic chunking (1 chunk/doc \u2192 multi-chunk per doc)",
+    "Rich chunk metadata with 15+ fields",
+    "Citation-ready chunks",
+    "Related documents graph",
+    "Enhanced YAML frontmatter (14 fields)",
+    "Embedding-ready JSON (ChromaDB/FAISS/Qdrant/Pinecone compatible)",
+    "Enhanced FAQs (15-25 Q&A per document)",
+    "Validation report v2",
+    "Statistics report",
+    "Updated indexes"
+  ]
+}

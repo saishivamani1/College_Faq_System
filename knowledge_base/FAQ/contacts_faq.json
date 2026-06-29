@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the contact number for Anurag University?",
+    "answer": "Toll Free: 81 81 057 057",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "What is the email address of Anurag University?",
+    "answer": "info@anurag.edu.in",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad – 500088, Telangana, India.",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "How can I reach the admissions office?",
+    "answer": "Call 81 81 057 057 or email info@anurag.edu.in or visit https://admissions.anurag.edu.in/",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "What are Anurag University's social media handles?",
+    "answer": "Facebook: /share/15ugSb343b/ | Instagram: @anuraguniversity | YouTube: @anuraguniversi1 | LinkedIn: anuraguniversity",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  }
+]

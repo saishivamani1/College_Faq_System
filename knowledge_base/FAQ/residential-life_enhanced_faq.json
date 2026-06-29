@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Is hostel facility available at Anurag University?",
+    "answer": "Yes, separate hostel facilities are available for boys and girls on campus.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "What is the hostel fee structure?",
+    "answer": "Hostel fees include room and food charges. Contact the hostel office for current year rates.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Is food provided in the hostel?",
+    "answer": "Yes, mess facility with vegetarian and non-vegetarian options is provided in hostels.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "What are the hostel timings and curfew?",
+    "answer": "Hostels have specific entry/exit timings. Outings require prior permission from the hostel warden.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Are there sports facilities in the hostel campus?",
+    "answer": "Yes, sports courts, gym, and recreational facilities are available within the campus.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Is wi-fi available in hostels?",
+    "answer": "Yes, wi-fi connectivity is provided in hostel rooms and common areas.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "How do I apply for hostel accommodation?",
+    "answer": "Apply for hostel at the time of admission. Availability is subject to seats. Contact the hostel office.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "residential_life"
+  }
+]

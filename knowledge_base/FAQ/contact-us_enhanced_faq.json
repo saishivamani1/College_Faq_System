@@ -1,0 +1,56 @@
+[
+  {
+    "question": "What is Anurag University's phone number?",
+    "answer": "Contact Anurag University at 040-65960000 or visit the contact page for department-specific numbers.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "What is the email address of Anurag University?",
+    "answer": "General inquiries: info@anurag.edu.in. Check the contact page for department-specific emails.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Ghatkesar, Medchal-Malkajgiri District, Hyderabad, Telangana 500 088.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.98,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "How do I reach Anurag University from Hyderabad?",
+    "answer": "Anurag University is ~25 km from Hyderabad city on the Warangal highway. Bus and transport services are available.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "What are the office hours of Anurag University?",
+    "answer": "General office hours are 9:00 AM to 5:00 PM, Monday to Saturday.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "Is there a transport facility from Hyderabad to Anurag University?",
+    "answer": "Yes, university buses operate from various locations in Hyderabad. Contact transport office for routes.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  }
+]

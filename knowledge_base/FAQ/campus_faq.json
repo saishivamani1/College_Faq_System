@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Does Anurag University have hostel facilities?",
+    "answer": "Yes, separate hostels for boys and girls with 24/7 security, Wi-Fi, and canteen facilities.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What sports facilities are available at Anurag University?",
+    "answer": "Cricket ground, basketball courts, badminton, volleyball, football, gymnasium, and indoor games.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "Is there a library at Anurag University?",
+    "answer": "Yes, a well-equipped central library with digital access, e-journals, and extended hours.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What transport facilities does Anurag University provide?",
+    "answer": "University buses cover multiple routes across Hyderabad and surrounding areas.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What dining options are available on campus?",
+    "answer": "Multiple canteens and mess facilities with vegetarian and non-vegetarian options.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "Is Wi-Fi available across the Anurag University campus?",
+    "answer": "Yes, high-speed Wi-Fi is available across the campus including hostels and libraries.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What cultural activities are organized on campus?",
+    "answer": "Annual cultural fest, technical fest, sports day, NSS, NCC, and student clubs.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  }
+]

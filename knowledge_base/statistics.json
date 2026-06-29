@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-06-26",
+  "version": "2.0",
+  "documents": {
+    "total_markdown_files": 25,
+    "total_json_files": 31,
+    "total_pdfs": 0,
+    "total_images": 0
+  },
+  "chunks": {
+    "total_chunks": 125,
+    "average_word_count": 52.4,
+    "average_token_count": 94.8,
+    "largest_chunk_tokens": 173,
+    "smallest_chunk_tokens": 34,
+    "largest_chunk_id": "RSC_003",
+    "smallest_chunk_id": "DCV_004"
+  },
+  "faq": {
+    "total_qa_pairs": 190,
+    "documents_covered": 20
+  },
+  "knowledge_graph": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "related_documents": {
+    "total_links": 93,
+    "documents_with_relations": 25
+  },
+  "categories": {
+    "total": 9,
+    "list": [
+      "Academics",
+      "Admissions",
+      "Campus",
+      "Contacts",
+      "Departments",
+      "Placements",
+      "Policies",
+      "Research",
+      "Student Services"
+    ]
+  },
+  "embedding_readiness": {
+    "total_embedding_files": 125,
+    "format": "JSON with embedding:null",
+    "compatible_with": [
+      "ChromaDB",
+      "FAISS",
+      "Qdrant",
+      "Milvus",
+      "Pinecone",
+      "Weaviate",
+      "LangChain",
+      "LlamaIndex"
+    ]
+  }
+}

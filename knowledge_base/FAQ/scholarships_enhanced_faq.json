@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "Merit scholarships, management scholarships, SC/ST/OBC scholarships, sports scholarships, and government schemes.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "How do I apply for a scholarship at Anurag University?",
+    "answer": "Apply through the university scholarship portal or the respective government scholarship portal (epass.telangana.gov.in).",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is there a scholarship for students from Telangana?",
+    "answer": "Yes, TS government scholarships including TSMS, fee reimbursement, and Vidya Deevena are available.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "What is the income limit for fee reimbursement scholarship?",
+    "answer": "Fee reimbursement is available for students whose family income is below the government-specified limit.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Can I get a full scholarship at Anurag University?",
+    "answer": "Full scholarships may be available for topper rank holders in EAMCET/JEE or merit-based criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is INSPIRE scholarship applicable at Anurag University?",
+    "answer": "INSPIRE scholarship for science students can be availed if you meet DST criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "What is the sports scholarship at Anurag University?",
+    "answer": "Outstanding sports achievers at state/national level may get fee waivers under the sports scholarship.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "When should I apply for scholarships?",
+    "answer": "Apply at the start of the academic year. Government scholarships have specific deadlines on their portals.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Do I need to renew scholarship every year?",
+    "answer": "Yes, most scholarships require renewal based on academic performance and income criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is there a scholarship for girl students?",
+    "answer": "Yes, special scholarships and fee concessions may be available for girl students under government and university schemes.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  }
+]

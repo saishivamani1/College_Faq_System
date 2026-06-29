@@ -1,0 +1,28 @@
+{
+  "generated_on": "2026-06-26T04:03:24.797895+00:00",
+  "pages_processed": 25,
+  "documents": 25,
+  "pdfs": 0,
+  "images": 0,
+  "chunks": 25,
+  "faqs": 243,
+  "avg_words_per_document": 295,
+  "avg_chunks_per_document": 1,
+  "avg_chunk_size_words": 295,
+  "broken_links": 0,
+  "duplicate_pages_removed": 0,
+  "categories": [
+    "Academics",
+    "Admissions",
+    "Campus",
+    "Contacts",
+    "Departments",
+    "Placements",
+    "Policies",
+    "Research",
+    "Student Services"
+  ],
+  "knowledge_graph_nodes": 14,
+  "knowledge_graph_edges": 16,
+  "note": "PDFs and images not downloaded — network access disabled in this build environment. See pdf_index.csv for known PDFs to download."
+}

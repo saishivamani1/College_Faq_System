@@ -1,0 +1,1946 @@
+[
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What programs does Anurag University offer for admission in 2026-27?",
+    "answer": "Anurag University offers B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more for 2026-27.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What is the eligibility criteria for B.Tech at Anurag University?",
+    "answer": "Candidates must have passed 10+2 with Physics, Chemistry, Mathematics with minimum 45% marks (40% for SC/ST) and a valid JEE Main / TS EAMCET / AP EAMCET / AnuragCET score.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "How do I apply for admission to Anurag University?",
+    "answer": "Visit https://admissions.anurag.edu.in/, fill the online form, upload documents, pay the fee, attend counselling, and confirm enrollment.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "10th and 12th marksheets, Transfer Certificate, Migration Certificate, Character Certificate, photographs, Aadhaar, Caste/Income certificates if applicable.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "AnuragCET Merit Scholarship (up to 100% waiver), JEE Main Scholarship, Board Merit, Sports, Arts & Culture scholarships, Need-Based Aid, and Free Laptops for toppers.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What is the admission process for MBA at Anurag University?",
+    "answer": "Candidates need a bachelor's degree with min. 50% and a valid CAT/MAT/XAT/CMAT/TS ICET score. Apply online at admissions.anurag.edu.in.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "Is there a direct admission option without entrance exams?",
+    "answer": "Management quota seats may be available. Contact the admissions office at 81 81 057 057 for details.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What is the fee structure for B.Tech at Anurag University?",
+    "answer": "Fees are as per the university fee notification. Contact admissions at info@anurag.edu.in or call 81 81 057 057 for exact figures.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "When does the counselling process start for 2026-27?",
+    "answer": "Counselling dates are announced on the university website. Visit https://www.anurag.edu.in/counselling for schedule.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "Can I apply for Ph.D at Anurag University?",
+    "answer": "Yes. Candidates need a master's degree with minimum 55% marks and must clear the entrance test conducted by Anurag University.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What is the contact for the Admissions Office?",
+    "answer": "Toll Free: 81 81 057 057 | Email: info@anurag.edu.in | Portal: https://admissions.anurag.edu.in/",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "Does Anurag University accept TS EAMCET scores?",
+    "answer": "Yes, TS EAMCET scores are accepted for B.Tech, B.Pharm, and B.Sc Agriculture admissions.",
+    "source_document": "admissions.md",
+    "chunk_id": "ADM_ADMI_006",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/admissions"
+  },
+  {
+    "question": "What programs does Anurag University offer for admission in 2026-27?",
+    "answer": "Anurag University offers B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more for 2026-27.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What is the eligibility criteria for B.Tech at Anurag University?",
+    "answer": "Candidates must have passed 10+2 with Physics, Chemistry, Mathematics with minimum 45% marks (40% for SC/ST) and a valid JEE Main / TS EAMCET / AP EAMCET / AnuragCET score.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "How do I apply for admission to Anurag University?",
+    "answer": "Visit https://admissions.anurag.edu.in/, fill the online form, upload documents, pay the fee, attend counselling, and confirm enrollment.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "10th and 12th marksheets, Transfer Certificate, Migration Certificate, Character Certificate, photographs, Aadhaar, Caste/Income certificates if applicable.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "AnuragCET Merit Scholarship (up to 100% waiver), JEE Main Scholarship, Board Merit, Sports, Arts & Culture scholarships, Need-Based Aid, and Free Laptops for toppers.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What is the admission process for MBA at Anurag University?",
+    "answer": "Candidates need a bachelor's degree with min. 50% and a valid CAT/MAT/XAT/CMAT/TS ICET score. Apply online at admissions.anurag.edu.in.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "Is there a direct admission option without entrance exams?",
+    "answer": "Management quota seats may be available. Contact the admissions office at 81 81 057 057 for details.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What is the fee structure for B.Tech at Anurag University?",
+    "answer": "Fees are as per the university fee notification. Contact admissions at info@anurag.edu.in or call 81 81 057 057 for exact figures.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "When does the counselling process start for 2026-27?",
+    "answer": "Counselling dates are announced on the university website. Visit https://www.anurag.edu.in/counselling for schedule.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "Can I apply for Ph.D at Anurag University?",
+    "answer": "Yes. Candidates need a master's degree with minimum 55% marks and must clear the entrance test conducted by Anurag University.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What is the contact for the Admissions Office?",
+    "answer": "Toll Free: 81 81 057 057 | Email: info@anurag.edu.in | Portal: https://admissions.anurag.edu.in/",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "Does Anurag University accept TS EAMCET scores?",
+    "answer": "Yes, TS EAMCET scores are accepted for B.Tech, B.Pharm, and B.Sc Agriculture admissions.",
+    "source_document": "fees.md",
+    "chunk_id": "ADM_FEES_007",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/fees"
+  },
+  {
+    "question": "What programs does Anurag University offer for admission in 2026-27?",
+    "answer": "Anurag University offers B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more for 2026-27.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What is the eligibility criteria for B.Tech at Anurag University?",
+    "answer": "Candidates must have passed 10+2 with Physics, Chemistry, Mathematics with minimum 45% marks (40% for SC/ST) and a valid JEE Main / TS EAMCET / AP EAMCET / AnuragCET score.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "How do I apply for admission to Anurag University?",
+    "answer": "Visit https://admissions.anurag.edu.in/, fill the online form, upload documents, pay the fee, attend counselling, and confirm enrollment.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "10th and 12th marksheets, Transfer Certificate, Migration Certificate, Character Certificate, photographs, Aadhaar, Caste/Income certificates if applicable.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "AnuragCET Merit Scholarship (up to 100% waiver), JEE Main Scholarship, Board Merit, Sports, Arts & Culture scholarships, Need-Based Aid, and Free Laptops for toppers.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What is the admission process for MBA at Anurag University?",
+    "answer": "Candidates need a bachelor's degree with min. 50% and a valid CAT/MAT/XAT/CMAT/TS ICET score. Apply online at admissions.anurag.edu.in.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "Is there a direct admission option without entrance exams?",
+    "answer": "Management quota seats may be available. Contact the admissions office at 81 81 057 057 for details.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What is the fee structure for B.Tech at Anurag University?",
+    "answer": "Fees are as per the university fee notification. Contact admissions at info@anurag.edu.in or call 81 81 057 057 for exact figures.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "When does the counselling process start for 2026-27?",
+    "answer": "Counselling dates are announced on the university website. Visit https://www.anurag.edu.in/counselling for schedule.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "Can I apply for Ph.D at Anurag University?",
+    "answer": "Yes. Candidates need a master's degree with minimum 55% marks and must clear the entrance test conducted by Anurag University.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What is the contact for the Admissions Office?",
+    "answer": "Toll Free: 81 81 057 057 | Email: info@anurag.edu.in | Portal: https://admissions.anurag.edu.in/",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "Does Anurag University accept TS EAMCET scores?",
+    "answer": "Yes, TS EAMCET scores are accepted for B.Tech, B.Pharm, and B.Sc Agriculture admissions.",
+    "source_document": "scholarships.md",
+    "chunk_id": "ADM_SCHO_008",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/scholarships"
+  },
+  {
+    "question": "What programs does Anurag University offer for admission in 2026-27?",
+    "answer": "Anurag University offers B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more for 2026-27.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What is the eligibility criteria for B.Tech at Anurag University?",
+    "answer": "Candidates must have passed 10+2 with Physics, Chemistry, Mathematics with minimum 45% marks (40% for SC/ST) and a valid JEE Main / TS EAMCET / AP EAMCET / AnuragCET score.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "How do I apply for admission to Anurag University?",
+    "answer": "Visit https://admissions.anurag.edu.in/, fill the online form, upload documents, pay the fee, attend counselling, and confirm enrollment.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "10th and 12th marksheets, Transfer Certificate, Migration Certificate, Character Certificate, photographs, Aadhaar, Caste/Income certificates if applicable.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "AnuragCET Merit Scholarship (up to 100% waiver), JEE Main Scholarship, Board Merit, Sports, Arts & Culture scholarships, Need-Based Aid, and Free Laptops for toppers.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What is the admission process for MBA at Anurag University?",
+    "answer": "Candidates need a bachelor's degree with min. 50% and a valid CAT/MAT/XAT/CMAT/TS ICET score. Apply online at admissions.anurag.edu.in.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "Is there a direct admission option without entrance exams?",
+    "answer": "Management quota seats may be available. Contact the admissions office at 81 81 057 057 for details.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What is the fee structure for B.Tech at Anurag University?",
+    "answer": "Fees are as per the university fee notification. Contact admissions at info@anurag.edu.in or call 81 81 057 057 for exact figures.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "When does the counselling process start for 2026-27?",
+    "answer": "Counselling dates are announced on the university website. Visit https://www.anurag.edu.in/counselling for schedule.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "Can I apply for Ph.D at Anurag University?",
+    "answer": "Yes. Candidates need a master's degree with minimum 55% marks and must clear the entrance test conducted by Anurag University.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "What is the contact for the Admissions Office?",
+    "answer": "Toll Free: 81 81 057 057 | Email: info@anurag.edu.in | Portal: https://admissions.anurag.edu.in/",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "Does Anurag University accept TS EAMCET scores?",
+    "answer": "Yes, TS EAMCET scores are accepted for B.Tech, B.Pharm, and B.Sc Agriculture admissions.",
+    "source_document": "why-anurag.md",
+    "chunk_id": "ADM_WHYA_009",
+    "category": "Admissions",
+    "source_url": "https://www.anurag.edu.in/why-anurag"
+  },
+  {
+    "question": "Does Anurag University have hostel facilities?",
+    "answer": "Yes, separate hostels for boys and girls with 24/7 security, Wi-Fi, and canteen facilities.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What sports facilities are available at Anurag University?",
+    "answer": "Cricket ground, basketball courts, badminton, volleyball, football, gymnasium, and indoor games.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "Is there a library at Anurag University?",
+    "answer": "Yes, a well-equipped central library with digital access, e-journals, and extended hours.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What transport facilities does Anurag University provide?",
+    "answer": "University buses cover multiple routes across Hyderabad and surrounding areas.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What dining options are available on campus?",
+    "answer": "Multiple canteens and mess facilities with vegetarian and non-vegetarian options.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "Is Wi-Fi available across the Anurag University campus?",
+    "answer": "Yes, high-speed Wi-Fi is available across the campus including hostels and libraries.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What cultural activities are organized on campus?",
+    "answer": "Annual cultural fest, technical fest, sports day, NSS, NCC, and student clubs.",
+    "source_document": "residential-life.md",
+    "chunk_id": "CAM_RESI_010",
+    "category": "Campus",
+    "source_url": "https://www.anurag.edu.in/campus/residential-life"
+  },
+  {
+    "question": "What is the contact number for Anurag University?",
+    "answer": "Toll Free: 81 81 057 057",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "What is the email address of Anurag University?",
+    "answer": "info@anurag.edu.in",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad – 500088, Telangana, India.",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "How can I reach the admissions office?",
+    "answer": "Call 81 81 057 057 or email info@anurag.edu.in or visit https://admissions.anurag.edu.in/",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "What are Anurag University's social media handles?",
+    "answer": "Facebook: /share/15ugSb343b/ | Instagram: @anuraguniversity | YouTube: @anuraguniversi1 | LinkedIn: anuraguniversity",
+    "source_document": "contact-us.md",
+    "chunk_id": "CON_CONT_011",
+    "category": "Contacts",
+    "source_url": "https://www.anurag.edu.in/contact-us"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What is the highest placement package at Anurag University?",
+    "answer": "53 LPA by Kushi Surana (CSE), placed at Microsoft, for the Class of 2026.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "What is the placement rate at Anurag University?",
+    "answer": "97% placement rate for the Class of 2026.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "How many companies recruit from Anurag University?",
+    "answer": "200+ companies recruited from Anurag University.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "Who are the top recruiters at Anurag University?",
+    "answer": "Microsoft, Amazon, TCS, Infosys, Wipro, LTIMindtree, Cognizant, Deloitte, and many more.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "How many job offers were made to the Class of 2026?",
+    "answer": "2100+ job offers were made to the Class of 2026.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "How many internships were secured?",
+    "answer": "920+ internships were secured by students.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "How many hours of training does Anurag University provide?",
+    "answer": "4380 hours of training before campus interviews.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "What is the Amazon offer range for Anurag students?",
+    "answer": "Amazon offered packages of ₹29 LPA, ₹33 LPA, and ₹38 LPA.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "Does Anurag University have a dedicated placement cell?",
+    "answer": "Yes, the Career Development Center (CDC) manages placements with industry tie-ups.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "What was the LTIMindtree hiring record?",
+    "answer": "LTIMindtree hired 300+ graduates from Anurag University, a record for Telugu states.",
+    "source_document": "placements.md",
+    "chunk_id": "PLC_PLAC_022",
+    "category": "Placements",
+    "source_url": "https://www.anurag.edu.in/placements"
+  },
+  {
+    "question": "What is the attendance policy at Anurag University?",
+    "answer": "Minimum 75% attendance is required to be eligible for examinations.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What are the exam rules at Anurag University?",
+    "answer": "Exams are conducted as per the academic calendar. Malpractice results in disqualification.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What is the code of conduct for students?",
+    "answer": "Students must adhere to the university's code of conduct covering academics, behavior, and campus rules.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "Does Anurag University have an anti-ragging policy?",
+    "answer": "Yes, as per UGC and Supreme Court guidelines, with strict penalties for violations.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What is the examination fee policy?",
+    "answer": "Examination fees are included in the annual fee structure. Late fee applies for delayed payment.",
+    "source_document": "policies.md",
+    "chunk_id": "POL_POLI_023",
+    "category": "Policies",
+    "source_url": "https://www.anurag.edu.in/policies"
+  },
+  {
+    "question": "What research centers does Anurag University have?",
+    "answer": "Anurag University has multiple research centers focused on AI, Pharmacy, Agriculture, Engineering, and Life Sciences.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Does Anurag University offer Ph.D programs?",
+    "answer": "Yes, Ph.D programs are offered across multiple disciplines including CSE, ECE, Management, Pharmacy, and more.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "What is the research output of Anurag University?",
+    "answer": "The university publishes research in Scopus/SCI journals and has active funded research projects.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Are there any funded research projects at Anurag University?",
+    "answer": "Yes, faculty and students participate in DST, AICTE, and industry-funded research projects.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Can industry professionals collaborate on research with Anurag University?",
+    "answer": "Yes, the university encourages industry-academia collaborations. Contact research@anurag.edu.in.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "What is the focus of the AI research center?",
+    "answer": "Machine learning, deep learning, computer vision, NLP, and autonomous systems.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Are there any international research collaborations?",
+    "answer": "Anurag University collaborates with national and international institutions for joint research.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "How do students get involved in research?",
+    "answer": "Through faculty-guided projects, research labs, conferences, and publication support.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "student-services.md",
+    "chunk_id": "STU_STUD_025",
+    "category": "Student Services",
+    "source_url": "https://www.anurag.edu.in/student-services"
+  }
+]

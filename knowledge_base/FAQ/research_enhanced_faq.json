@@ -1,0 +1,65 @@
+[
+  {
+    "question": "What research centers does Anurag University have?",
+    "answer": "Anurag has multiple research centers in areas like AI, agriculture, pharma, civil engineering, and more.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Can undergraduate students participate in research?",
+    "answer": "Yes, UG students can participate in research through projects, internships, and faculty-guided research.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "How do I apply for Ph.D at Anurag University?",
+    "answer": "Apply through the Ph.D admissions process. Entrance test and interview are typically required.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Does Anurag University publish research papers?",
+    "answer": "Yes, faculty and students publish regularly in Scopus, SCI, and UGC-listed journals.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Are there funded research projects at Anurag?",
+    "answer": "Yes, research is funded by DST, AICTE, SERB, and industry collaborations.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "What is the Ph.D stipend at Anurag University?",
+    "answer": "Full-time Ph.D scholars may receive fellowships/stipends. Contact the research office for details.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Does Anurag University have any patents?",
+    "answer": "Yes, faculty and students have filed and obtained patents in various domains.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "research"
+  }
+]

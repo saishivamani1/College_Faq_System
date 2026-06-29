@@ -1,0 +1,36 @@
+{
+  "types": [
+    {
+      "name": "AnuragCET Merit Scholarship",
+      "max_waiver": "100%",
+      "basis": "AnuragCET rank"
+    },
+    {
+      "name": "JEE Main Scholarship",
+      "max_waiver": "varies",
+      "basis": "JEE Main percentile"
+    },
+    {
+      "name": "Board Merit Scholarship",
+      "max_waiver": "varies",
+      "basis": "10+2 marks (90%+)"
+    },
+    {
+      "name": "Sports Scholarship",
+      "max_waiver": "100%",
+      "basis": "State/National sports achievement"
+    },
+    {
+      "name": "Arts & Culture Scholarship",
+      "max_waiver": "varies",
+      "basis": "Arts achievement"
+    },
+    {
+      "name": "Need-Based Financial Aid",
+      "max_waiver": "varies",
+      "basis": "Family income"
+    }
+  ],
+  "free_laptop_scheme": true,
+  "source": "https://www.anurag.edu.in/scholarships"
+}

@@ -1,0 +1,22 @@
+{
+  "university_name": "Anurag University",
+  "address": "Venkatapur, Hyderabad \u2013 500088, Telangana, India",
+  "toll_free": "81 81 057 057",
+  "general_email": "info@anurag.edu.in",
+  "placements_email": "placements@anurag.edu.in",
+  "admissions_portal": "https://admissions.anurag.edu.in/",
+  "website": "https://www.anurag.edu.in",
+  "social": {
+    "facebook": "https://www.facebook.com/share/15ugSb343b/",
+    "instagram": "https://www.instagram.com/anuraguniversity",
+    "youtube": "https://youtube.com/@anuraguniversi1",
+    "linkedin": "https://www.linkedin.com/company/anuraguniversity/",
+    "twitter": "https://x.com/AnuragUniversi1"
+  },
+  "leadership": {
+    "chancellor": "Dr. U.B. Desai",
+    "chairman_gect": "Dr. P. Rajeshwar Reddy",
+    "vice_chancellor": "Dr. Archana Mantri",
+    "ceo": "Mrs. S. Neelima"
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "version": "1.1",
+  "generated_on": "2026-06-26T04:03:24.797895+00:00",
+  "pages": [
+    {
+      "url": "https://www.anurag.edu.in/about-us",
+      "filename": "about-us.md",
+      "category": "Academics",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "3d71bf6f5c8bb1fa1e63ac0b0a3b23aa",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/academics",
+      "filename": "academics.md",
+      "category": "Academics",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "dde81b8e544589ebf867a3e82e7f68bb",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/accreditations",
+      "filename": "accreditations.md",
+      "category": "Academics",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "a30772005cff5554edf8adfaa38016fc",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/",
+      "filename": "home.md",
+      "category": "Academics",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "590497ce61b07075259e8cfd2556aaba",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/programs",
+      "filename": "programs.md",
+      "category": "Academics",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "e1a9a428b6efa7d8057051c37cbb094e",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/admissions",
+      "filename": "admissions.md",
+      "category": "Admissions",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "ef8a28ee8e22769efafeddd255af9f96",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/fees",
+      "filename": "fees.md",
+      "category": "Admissions",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "11a1f7eea63068b97855dfbde1b62335",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/scholarships",
+      "filename": "scholarships.md",
+      "category": "Admissions",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "6d1403528fba6c991ff68b1ea83b1d3a",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/why-anurag",
+      "filename": "why-anurag.md",
+      "category": "Admissions",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "6a2abd766ecc890b2856a3a86ad7f279",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/campus/residential-life",
+      "filename": "residential-life.md",
+      "category": "Campus",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "2746a96957e7a673385bb1e5f100fd3d",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/contact-us",
+      "filename": "contact-us.md",
+      "category": "Contacts",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "4449fc90528bd4d6faf4761f2e0c999c",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/agriculture",
+      "filename": "dept-agriculture.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "3ac192244dd8716f79583e47fd6250f5",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/aiml",
+      "filename": "dept-aiml.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "103321dba87fde67ff881c2499cdea65",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/civil",
+      "filename": "dept-civil.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "ebd0a634d9798e98fc0be922503d30a1",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/cse",
+      "filename": "dept-cse.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "34ac39275e1986fdf6d28ce912311b82",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/ece",
+      "filename": "dept-ece.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "cecdc2dccb60643877af71c864c26380",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/eee",
+      "filename": "dept-eee.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "fba682a025362751248369c3d8571e0e",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/it",
+      "filename": "dept-it.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "3c0cd93b0374a7134476bc20baa52291",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/management",
+      "filename": "dept-management.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "1ea692eab4e4c344b1ddb17bfc05311c",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/engineering/mechanical",
+      "filename": "dept-mechanical.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "9bc68a3de02a10790f5793174ef3ee73",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/school/pharmacy",
+      "filename": "dept-pharmacy.md",
+      "category": "Departments",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "310704e083143656d53056984993089a",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/placements",
+      "filename": "placements.md",
+      "category": "Placements",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "79f299cc944cc4e734ecd63c171101de",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/policies",
+      "filename": "policies.md",
+      "category": "Policies",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "b2e0fdd14cea48658804c6f4ad38fa5a",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/research",
+      "filename": "research.md",
+      "category": "Research",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "e9084263dcee635d4a72e264172bf543",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/student-services",
+      "filename": "student-services.md",
+      "category": "Student Services",
+      "last_crawled": "2026-06-26T04:03:24.797895+00:00",
+      "last_modified": "2026-06-26",
+      "etag": null,
+      "hash": "8e8b356dcc99bff6e3df7efd70d05346",
+      "status": "crawled"
+    },
+    {
+      "url": "https://www.anurag.edu.in/hostel",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/transport",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/anti-ragging",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/library",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/sports",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/nss-ncc",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/phd-admissions",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/academic-calendar",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/exam-rules",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    },
+    {
+      "url": "https://www.anurag.edu.in/attendance-policy",
+      "filename": null,
+      "category": null,
+      "last_crawled": null,
+      "last_modified": null,
+      "etag": null,
+      "hash": null,
+      "status": "pending"
+    }
+  ]
+}

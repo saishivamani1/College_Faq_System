@@ -1,0 +1,5 @@
+{
+  "minimum_attendance_percent": 75,
+  "medical_leave": "Counted separately with valid certificate",
+  "consequence_of_shortage": "Not permitted to appear in semester-end examinations"
+}

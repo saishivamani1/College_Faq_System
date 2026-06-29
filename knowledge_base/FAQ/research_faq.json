@@ -1,0 +1,66 @@
+[
+  {
+    "question": "What research centers does Anurag University have?",
+    "answer": "Anurag University has multiple research centers focused on AI, Pharmacy, Agriculture, Engineering, and Life Sciences.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Does Anurag University offer Ph.D programs?",
+    "answer": "Yes, Ph.D programs are offered across multiple disciplines including CSE, ECE, Management, Pharmacy, and more.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "What is the research output of Anurag University?",
+    "answer": "The university publishes research in Scopus/SCI journals and has active funded research projects.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Are there any funded research projects at Anurag University?",
+    "answer": "Yes, faculty and students participate in DST, AICTE, and industry-funded research projects.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Can industry professionals collaborate on research with Anurag University?",
+    "answer": "Yes, the university encourages industry-academia collaborations. Contact research@anurag.edu.in.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "What is the focus of the AI research center?",
+    "answer": "Machine learning, deep learning, computer vision, NLP, and autonomous systems.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "Are there any international research collaborations?",
+    "answer": "Anurag University collaborates with national and international institutions for joint research.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  },
+  {
+    "question": "How do students get involved in research?",
+    "answer": "Through faculty-guided projects, research labs, conferences, and publication support.",
+    "source_document": "research.md",
+    "chunk_id": "RES_RESE_024",
+    "category": "Research",
+    "source_url": "https://www.anurag.edu.in/research"
+  }
+]

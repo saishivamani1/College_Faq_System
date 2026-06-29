@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What is the highest package offered at Anurag University?",
+    "answer": "The highest CTC varies annually. Check the official placements page for the latest statistics.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Which companies recruit from Anurag University?",
+    "answer": "Major recruiters include TCS, Infosys, Wipro, Cognizant, Capgemini, Amazon, Deloitte, and many more.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does Anurag University have 100% placement?",
+    "answer": "Anurag has a strong placement record with a large number of students placed each year across sectors.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "How do I register for campus placements?",
+    "answer": "Register through the Training and Placement Cell (TPC). Eligibility depends on CGPA and backlogs.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "What is the average salary package at Anurag University?",
+    "answer": "Average CTC varies by department and year. Contact the placement cell for current statistics.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does Anurag University offer internship placements?",
+    "answer": "Yes, the placement cell facilitates internships with partner companies during summer breaks.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Is there any CGPA requirement for sitting in placements?",
+    "answer": "Many companies require minimum 6.0 CGPA and no active backlogs. Requirements vary by recruiter.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "What kind of training is provided before placements?",
+    "answer": "Aptitude training, soft skills, technical workshops, mock interviews, and group discussion sessions.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Can final year students from all branches sit for placements?",
+    "answer": "Yes, placements are open to all eligible final year students across departments.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does the university support off-campus placements?",
+    "answer": "Yes, students are supported with job listings, resume assistance, and referral networks for off-campus roles too.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "total_centers": "25+",
+  "total_partnerships": "150+",
+  "research_linked_outcomes": "90%",
+  "highest_research_package_lpa": 25,
+  "focus_areas": [
+    "Artificial Intelligence & Machine Learning",
+    "Data Science & Analytics",
+    "Cybersecurity",
+    "Embedded Systems & IoT",
+    "VLSI Design",
+    "Agricultural Biotechnology",
+    "Pharmaceutical Sciences",
+    "Environmental Engineering",
+    "Biomedical Engineering",
+    "Renewable Energy"
+  ],
+  "funding_agencies": [
+    "DST",
+    "DRDO",
+    "AICTE"
+  ],
+  "source": "https://www.anurag.edu.in/research"
+}

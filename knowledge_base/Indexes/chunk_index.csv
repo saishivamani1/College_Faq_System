@@ -1,0 +1,126 @@
+chunk_id,document,category,section,token_estimate,word_count,source_url,chunk_index,total_chunks
+ABT_001,about-us.md,Academics,"About Anurag University — Vision, Mission & Leadership",136,93,https://www.anurag.edu.in/about-us,1,5
+ABT_002,about-us.md,Academics,Vision,126,77,https://www.anurag.edu.in/about-us,2,5
+ABT_003,about-us.md,Academics,Anurag in Numbers,113,67,https://www.anurag.edu.in/about-us,3,5
+ABT_004,about-us.md,Academics,What We Stand For,145,81,https://www.anurag.edu.in/about-us,4,5
+ABT_005,about-us.md,Academics,Accreditations & Recognitions,78,42,https://www.anurag.edu.in/about-us,5,5
+ACA_001,academics.md,Academics,Academic Experience at Anurag University,78,53,https://www.anurag.edu.in/academics,1,6
+ACA_002,academics.md,Academics,Academic Structure,108,59,https://www.anurag.edu.in/academics,2,6
+ACA_003,academics.md,Academics,Attendance Policy,121,69,https://www.anurag.edu.in/academics,3,6
+ACA_004,academics.md,Academics,Grading System (10-Point CGPA Scale),126,69,https://www.anurag.edu.in/academics,4,6
+ACA_005,academics.md,Academics,Curriculum Design,106,51,https://www.anurag.edu.in/academics,5,6
+ACA_006,academics.md,Academics,Learning Resources,94,51,https://www.anurag.edu.in/academics,6,6
+ACC_001,accreditations.md,Academics,Accreditations & Rankings — Anurag University,56,35,https://www.anurag.edu.in/accreditations,1,4
+ACC_002,accreditations.md,Academics,National Accreditations,117,67,https://www.anurag.edu.in/accreditations,2,4
+ACC_003,accreditations.md,Academics,NIRF (National Institutional Ranking Framework),118,55,https://www.anurag.edu.in/accreditations,3,4
+ACC_004,accreditations.md,Academics,Key Facts,78,35,https://www.anurag.edu.in/accreditations,4,4
+HOM_001,home.md,Academics,Anurag University — Home,148,106,https://www.anurag.edu.in/,1,3
+HOM_002,home.md,Academics,Contact,72,40,https://www.anurag.edu.in/,2,3
+HOM_003,home.md,Academics,Navigation Links,65,36,https://www.anurag.edu.in/,3,3
+PRG_001,programs.md,Academics,All Programs — Anurag University (70+ Degrees),72,46,https://www.anurag.edu.in/programs,1,8
+PRG_002,programs.md,Academics,School of Engineering,168,102,https://www.anurag.edu.in/programs,2,8
+PRG_003,programs.md,Academics,School of Management,92,35,https://www.anurag.edu.in/programs,3,8
+PRG_004,programs.md,Academics,School of Agriculture,84,44,https://www.anurag.edu.in/programs,4,8
+PRG_005,programs.md,Academics,School of Engineering,126,71,https://www.anurag.edu.in/programs,5,8
+PRG_006,programs.md,Academics,School of Management,136,69,https://www.anurag.edu.in/programs,6,8
+PRG_007,programs.md,Academics,School of International Studies,128,65,https://www.anurag.edu.in/programs,7,8
+PRG_008,programs.md,Academics,Schools at Anurag University,90,50,https://www.anurag.edu.in/programs,8,8
+ADM_001,admissions.md,Admissions,Admissions at Anurag University 2026–27,76,51,https://www.anurag.edu.in/admissions,1,5
+ADM_002,admissions.md,Admissions,How to Apply,124,62,https://www.anurag.edu.in/admissions,2,5
+ADM_003,admissions.md,Admissions,MBA,96,38,https://www.anurag.edu.in/admissions,3,5
+ADM_004,admissions.md,Admissions,Ph.D,100,59,https://www.anurag.edu.in/admissions,4,5
+ADM_005,admissions.md,Admissions,Counselling Process,85,43,https://www.anurag.edu.in/admissions,5,5
+FEE_001,fees.md,Admissions,Fee Structure 2026–27 — Anurag University,74,49,https://www.anurag.edu.in/fees,1,6
+FEE_002,fees.md,Admissions,B.Tech Programs,148,78,https://www.anurag.edu.in/fees,2,6
+FEE_003,fees.md,Admissions,Pharmacy Programs,90,42,https://www.anurag.edu.in/fees,3,6
+FEE_004,fees.md,Admissions,Nursing,97,54,https://www.anurag.edu.in/fees,4,6
+FEE_005,fees.md,Admissions,Fee Payment,76,40,https://www.anurag.edu.in/fees,5,6
+FEE_006,fees.md,Admissions,Note,66,35,https://www.anurag.edu.in/fees,6,6
+SCH_001,scholarships.md,Admissions,Scholarships at Anurag University — Up to 100% Fee Waiver,72,43,https://www.anurag.edu.in/scholarships,1,6
+SCH_002,scholarships.md,Admissions,1. AnuragCET Merit Scholarship,96,45,https://www.anurag.edu.in/scholarships,2,6
+SCH_003,scholarships.md,Admissions,3. Board Merit Scholarship,89,43,https://www.anurag.edu.in/scholarships,3,6
+SCH_004,scholarships.md,Admissions,5. Arts & Culture Scholarship,77,29,https://www.anurag.edu.in/scholarships,4,6
+SCH_005,scholarships.md,Admissions,7. Free Laptop Scheme,77,37,https://www.anurag.edu.in/scholarships,5,6
+SCH_006,scholarships.md,Admissions,How to Apply for Scholarship,125,70,https://www.anurag.edu.in/scholarships,6,6
+WHY_001,why-anurag.md,Admissions,Why Choose Anurag University,76,52,https://www.anurag.edu.in/why-anurag,1,6
+WHY_002,why-anurag.md,Admissions,1. NAAC A+ Accreditation,86,32,https://www.anurag.edu.in/why-anurag,2,6
+WHY_003,why-anurag.md,Admissions,3. Highest Package: 53 LPA,77,34,https://www.anurag.edu.in/why-anurag,3,6
+WHY_004,why-anurag.md,Admissions,7. World-Class Infrastructure,65,27,https://www.anurag.edu.in/why-anurag,4,6
+WHY_005,why-anurag.md,Admissions,Campus & Location,128,77,https://www.anurag.edu.in/why-anurag,5,6
+WHY_006,why-anurag.md,Admissions,Apply Today,52,19,https://www.anurag.edu.in/why-anurag,6,6
+RES_001,residential-life.md,Campus,Campus Life & Residential Facilities — Anurag University,85,55,https://www.anurag.edu.in/campus/residential-life,1,6
+RES_002,residential-life.md,Campus,Boys Hostel,114,60,https://www.anurag.edu.in/campus/residential-life,2,6
+RES_003,residential-life.md,Campus,Sports Facilities,113,67,https://www.anurag.edu.in/campus/residential-life,3,6
+RES_004,residential-life.md,Campus,Medical Facilities,93,51,https://www.anurag.edu.in/campus/residential-life,4,6
+RES_005,residential-life.md,Campus,Learning Spaces,84,48,https://www.anurag.edu.in/campus/residential-life,5,6
+RES_006,residential-life.md,Campus,Campus Area & Location,68,28,https://www.anurag.edu.in/campus/residential-life,6,6
+CON_001,contact-us.md,Contacts,Contact Anurag University — Offices & Departments,54,33,https://www.anurag.edu.in/contact-us,1,3
+CON_002,contact-us.md,Contacts,Admissions,61,31,https://www.anurag.edu.in/contact-us,2,3
+CON_003,contact-us.md,Contacts,Leadership Contacts,90,56,https://www.anurag.edu.in/contact-us,3,3
+DAG_001,dept-agriculture.md,Departments,School of Agriculture — Anurag University,66,43,https://www.anurag.edu.in/school/agriculture,1,4
+DAG_002,dept-agriculture.md,Departments,Programs Offered,110,59,https://www.anurag.edu.in/school/agriculture,2,4
+DAG_003,dept-agriculture.md,Departments,Infrastructure,72,43,https://www.anurag.edu.in/school/agriculture,3,4
+DAG_004,dept-agriculture.md,Departments,Career Opportunities,73,43,https://www.anurag.edu.in/school/agriculture,4,4
+DAI_001,dept-aiml.md,Departments,Department of Artificial Intelligence & Machine Learning (AI/ML) — Anurag University,101,64,https://www.anurag.edu.in/school/engineering/aiml,1,5
+DAI_002,dept-aiml.md,Departments,Programs Offered,153,81,https://www.anurag.edu.in/school/engineering/aiml,2,5
+DAI_003,dept-aiml.md,Departments,Research Focus Areas,69,37,https://www.anurag.edu.in/school/engineering/aiml,3,5
+DAI_004,dept-aiml.md,Departments,Career Opportunities,84,46,https://www.anurag.edu.in/school/engineering/aiml,4,5
+DAI_005,dept-aiml.md,Departments,School,45,15,https://www.anurag.edu.in/school/engineering/aiml,5,5
+DCV_001,dept-civil.md,Departments,Department of Civil Engineering — Anurag University,60,37,https://www.anurag.edu.in/school/engineering/civil,1,4
+DCV_002,dept-civil.md,Departments,Programs Offered,128,75,https://www.anurag.edu.in/school/engineering/civil,2,4
+DCV_003,dept-civil.md,Departments,Labs,73,39,https://www.anurag.edu.in/school/engineering/civil,3,4
+DCV_004,dept-civil.md,Departments,School,34,15,https://www.anurag.edu.in/school/engineering/civil,4,4
+DCS_001,dept-cse.md,Departments,Department of Computer Science Engineering (CSE) — Anurag University,96,62,https://www.anurag.edu.in/school/engineering/cse,1,5
+DCS_002,dept-cse.md,Departments,Programs Offered,144,72,https://www.anurag.edu.in/school/engineering/cse,2,5
+DCS_003,dept-cse.md,Departments,Key Specializations,137,73,https://www.anurag.edu.in/school/engineering/cse,3,5
+DCS_004,dept-cse.md,Departments,Placement Record (CSE),92,55,https://www.anurag.edu.in/school/engineering/cse,4,5
+DCS_005,dept-cse.md,Departments,School,38,15,https://www.anurag.edu.in/school/engineering/cse,5,5
+DCE_001,dept-ece.md,Departments,Department of Electronics & Communication Engineering (ECE) — Anurag University,78,48,https://www.anurag.edu.in/school/engineering/ece,1,4
+DCE_002,dept-ece.md,Departments,Programs Offered,149,85,https://www.anurag.edu.in/school/engineering/ece,2,4
+DCE_003,dept-ece.md,Departments,Specializations,72,38,https://www.anurag.edu.in/school/engineering/ece,3,4
+DCE_004,dept-ece.md,Departments,Career Opportunities,68,37,https://www.anurag.edu.in/school/engineering/ece,4,4
+DEE_001,dept-eee.md,Departments,Department of Electrical & Electronics Engineering (EEE) — Anurag University,77,47,https://www.anurag.edu.in/school/engineering/eee,1,4
+DEE_002,dept-eee.md,Departments,Programs Offered,114,60,https://www.anurag.edu.in/school/engineering/eee,2,4
+DEE_003,dept-eee.md,Departments,Specializations,56,30,https://www.anurag.edu.in/school/engineering/eee,3,4
+DEE_004,dept-eee.md,Departments,Career Opportunities,69,37,https://www.anurag.edu.in/school/engineering/eee,4,4
+DIT_001,dept-it.md,Departments,Department of Information Technology (IT) — Anurag University,64,39,https://www.anurag.edu.in/school/engineering/it,1,3
+DIT_002,dept-it.md,Departments,Programs Offered,118,65,https://www.anurag.edu.in/school/engineering/it,2,3
+DIT_003,dept-it.md,Departments,Career Opportunities,64,35,https://www.anurag.edu.in/school/engineering/it,3,3
+DMG_001,dept-management.md,Departments,School of Management — Anurag University,69,45,https://www.anurag.edu.in/school/management,1,4
+DMG_002,dept-management.md,Departments,Programs Offered,116,63,https://www.anurag.edu.in/school/management,2,4
+DMG_003,dept-management.md,Departments,Core Subjects (MBA),82,49,https://www.anurag.edu.in/school/management,3,4
+DMG_004,dept-management.md,Departments,Career Opportunities (MBA),80,47,https://www.anurag.edu.in/school/management,4,4
+DMC_001,dept-mechanical.md,Departments,Department of Mechanical Engineering — Anurag University,64,40,https://www.anurag.edu.in/school/engineering/mechanical,1,4
+DMC_002,dept-mechanical.md,Departments,Programs Offered,118,67,https://www.anurag.edu.in/school/engineering/mechanical,2,4
+DMC_003,dept-mechanical.md,Departments,Specializations,66,36,https://www.anurag.edu.in/school/engineering/mechanical,3,4
+DMC_004,dept-mechanical.md,Departments,Career Opportunities,64,36,https://www.anurag.edu.in/school/engineering/mechanical,4,4
+DPH_001,dept-pharmacy.md,Departments,School of Pharmacy — Anurag University,70,46,https://www.anurag.edu.in/school/pharmacy,1,4
+DPH_002,dept-pharmacy.md,Departments,Programs Offered,156,90,https://www.anurag.edu.in/school/pharmacy,2,4
+DPH_003,dept-pharmacy.md,Departments,Labs,69,40,https://www.anurag.edu.in/school/pharmacy,3,4
+DPH_004,dept-pharmacy.md,Departments,Career Opportunities,76,42,https://www.anurag.edu.in/school/pharmacy,4,4
+PLC_001,placements.md,Placements,Placements at Anurag University — Career Services,105,71,https://www.anurag.edu.in/placements,1,7
+PLC_002,placements.md,Placements,Placement Statistics — Class of 2026,142,67,https://www.anurag.edu.in/placements,2,7
+PLC_003,placements.md,Placements,Success Stories — Class of 2026,128,68,https://www.anurag.edu.in/placements,3,7
+PLC_004,placements.md,Placements,Year-wise Placement Summary,138,63,https://www.anurag.edu.in/placements,4,7
+PLC_005,placements.md,Placements,Top Recruiting Companies (2025–26),165,92,https://www.anurag.edu.in/placements,5,7
+PLC_006,placements.md,Placements,Placement Cell Services,81,47,https://www.anurag.edu.in/placements,6,7
+PLC_007,placements.md,Placements,Contact Placement Cell,60,20,https://www.anurag.edu.in/placements,7,7
+POL_001,policies.md,Policies,"University Policies, Statutes & Regulations — Anurag University",82,53,https://www.anurag.edu.in/policies,1,6
+POL_002,policies.md,Policies,Academic Policies,100,48,https://www.anurag.edu.in/policies,2,6
+POL_003,policies.md,Policies,Fee Policies,80,40,https://www.anurag.edu.in/policies,3,6
+POL_004,policies.md,Policies,Code of Conduct,82,43,https://www.anurag.edu.in/policies,4,6
+POL_005,policies.md,Policies,Leave Policy,152,98,https://www.anurag.edu.in/policies,5,6
+POL_006,policies.md,Policies,IQAC (Internal Quality Assurance Cell),89,38,https://www.anurag.edu.in/policies,6,6
+RSC_001,research.md,Research,Research & Innovation — Anurag University,97,66,https://www.anurag.edu.in/research,1,7
+RSC_002,research.md,Research,Research Vision,94,41,https://www.anurag.edu.in/research,2,7
+RSC_003,research.md,Research,Research Impact,173,106,https://www.anurag.edu.in/research,3,7
+RSC_004,research.md,Research,Faculty-Led Research,84,46,https://www.anurag.edu.in/research,4,7
+RSC_005,research.md,Research,Research Outcomes,97,55,https://www.anurag.edu.in/research,5,7
+RSC_006,research.md,Research,Publications & Patents,90,46,https://www.anurag.edu.in/research,6,7
+RSC_007,research.md,Research,Research Committees & Governance,105,55,https://www.anurag.edu.in/research,7,7
+STS_001,student-services.md,Student Services,Student Services & Welfare — Anurag University,96,64,https://www.anurag.edu.in/student-services,1,6
+STS_002,student-services.md,Student Services,NSS (National Service Scheme),106,56,https://www.anurag.edu.in/student-services,2,6
+STS_003,student-services.md,Student Services,Student Clubs & Activities,114,69,https://www.anurag.edu.in/student-services,3,6
+STS_004,student-services.md,Student Services,Grievance Cell,70,34,https://www.anurag.edu.in/student-services,4,6
+STS_005,student-services.md,Student Services,Alumni Network,85,46,https://www.anurag.edu.in/student-services,5,6
+STS_006,student-services.md,Student Services,Beyond Classroom Activities,110,63,https://www.anurag.edu.in/student-services,6,6

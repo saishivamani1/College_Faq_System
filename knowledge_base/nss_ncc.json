@@ -1,0 +1,15 @@
+{
+  "nss": {
+    "active": true,
+    "page": "https://www.anurag.edu.in/nss"
+  },
+  "ncc": {
+    "active": true,
+    "wings": [
+      "Army",
+      "Navy",
+      "Air Force"
+    ],
+    "page": "https://www.anurag.edu.in/ncc"
+  }
+}

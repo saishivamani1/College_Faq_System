@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Pharmacy department offer?",
+    "answer": "B.Tech and M.Tech programs in Pharmacy are offered. Check programs.md for full details.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What is the intake capacity of the Pharmacy department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Does Pharmacy department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What are the placement opportunities for Pharmacy students?",
+    "answer": "Students from Pharmacy are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Who are the top recruiters for Pharmacy graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Is Pharmacy a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Pharmacy is a strong choice.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What is the fee for B.Tech in Pharmacy?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Are there research opportunities in Pharmacy?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Pharmacy.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What software/tools are taught in Pharmacy?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Does the Pharmacy department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  }
+]

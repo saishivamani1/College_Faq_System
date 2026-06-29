@@ -1,0 +1,402 @@
+[
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "about-us.md",
+    "chunk_id": "ACA_ABOU_001",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/about-us"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "academics.md",
+    "chunk_id": "ACA_ACAD_002",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/academics"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "accreditations.md",
+    "chunk_id": "ACA_ACCR_003",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/accreditations"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "home.md",
+    "chunk_id": "ACA_HOME_004",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/"
+  },
+  {
+    "question": "How many programs does Anurag University offer?",
+    "answer": "Anurag University offers 70+ programs across 7 Schools.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Is Anurag University NAAC accredited?",
+    "answer": "Yes, Anurag University holds NAAC A+ accreditation along with NBA, UGC recognition, PCI, and MCI approvals.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What are the schools at Anurag University?",
+    "answer": "Anurag University has 7 Schools covering Engineering, Management, Pharmacy, Agriculture, Nursing, Sciences, and more.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What is the vision of Anurag University?",
+    "answer": "To be the choicest destination of learning and transformation that fosters the next generations to discover their potential, ignite passion and shape pursuits.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "When was Anurag University established?",
+    "answer": "Anurag University was established in 2010 under the Gayathri Educational and Cultural Trust (GECT).",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Hyderabad, Telangana – 500088, India.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Who is the Vice Chancellor of Anurag University?",
+    "answer": "Dr. Archana Mantri is the Vice Chancellor.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What is the total alumni strength of Anurag University?",
+    "answer": "Anurag University has 35,000+ alumni.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "What accreditations does Anurag University hold?",
+    "answer": "NAAC A+, NBA, UGC recognized, PCI (Pharmacy Council of India), and MCI (Medical Council of India).",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  },
+  {
+    "question": "Does Anurag University offer distance learning programs?",
+    "answer": "For distance learning options, contact info@anurag.edu.in or visit the official website.",
+    "source_document": "programs.md",
+    "chunk_id": "ACA_PROG_005",
+    "category": "Academics",
+    "source_url": "https://www.anurag.edu.in/programs"
+  }
+]

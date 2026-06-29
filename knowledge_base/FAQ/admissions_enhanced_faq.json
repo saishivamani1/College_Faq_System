@@ -1,0 +1,137 @@
+[
+  {
+    "question": "What is the last date for B.Tech admissions at Anurag University?",
+    "answer": "Admission deadlines vary each year. Check admissions.anurag.edu.in for current year dates.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Can I get admission to B.Tech with a diploma?",
+    "answer": "Yes, lateral entry (2nd year direct admission) is available for diploma holders with 60%+ marks.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What CGPA is required for B.Tech admission?",
+    "answer": "You need minimum 45% marks in 10+2 (40% for SC/ST) with Physics, Chemistry, and Mathematics.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "How do I apply for B.Tech at Anurag University?",
+    "answer": "Visit admissions.anurag.edu.in, fill the online form, upload documents, pay fee, and attend counselling.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What documents should I upload during admission?",
+    "answer": "10th and 12th mark sheets, transfer certificate, migration certificate, JEE/EAMCET rank card, photos, and ID proof.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Is JEE mandatory for Anurag University admission?",
+    "answer": "No. TS EAMCET, AP EAMCET, AnuragCET, or JEE Main score are all accepted.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is the counselling process like?",
+    "answer": "After document verification, you attend a counselling session, select branch, and pay fees to confirm admission.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Does Anurag University accept EAMCET rank?",
+    "answer": "Yes, both TS EAMCET and AP EAMCET ranks are accepted for B.Tech admissions.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What programs are available for 2026-27 admissions?",
+    "answer": "B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "How do I get an admission form for MBA?",
+    "answer": "Visit admissions.anurag.edu.in and apply online with your CAT/MAT/XAT/CMAT/TS ICET score.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is the minimum percentage for MBA admission?",
+    "answer": "You need a bachelor's degree in any discipline with minimum 50% marks.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Can NRI students apply to Anurag University?",
+    "answer": "Yes, NRI/foreign students can apply through the international admissions process.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Is there spot admission available?",
+    "answer": "Spot admissions may be available based on seat availability after main counselling rounds.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.7,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Where is the Anurag University admission office?",
+    "answer": "Venkatapur, Ghatkesar, Medchal-Malkajgiri District, Hyderabad, Telangana 500 088.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is AnuragCET?",
+    "answer": "AnuragCET is Anurag University's own entrance test accepted alongside EAMCET and JEE for admissions.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  }
+]

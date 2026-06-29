@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Civil Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Civil Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What is the intake capacity of the Civil Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Does Civil Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What are the placement opportunities for Civil Engineering students?",
+    "answer": "Students from Civil Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Who are the top recruiters for Civil Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Is Civil Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Civil Engineering is a strong choice.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What is the fee for B.Tech in Civil Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Are there research opportunities in Civil Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Civil Engineering.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What software/tools are taught in Civil Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Does the Civil Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  }
+]

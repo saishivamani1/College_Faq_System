@@ -1,0 +1,1712 @@
+[
+  {
+    "question": "What is the last date for B.Tech admissions at Anurag University?",
+    "answer": "Admission deadlines vary each year. Check admissions.anurag.edu.in for current year dates.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Can I get admission to B.Tech with a diploma?",
+    "answer": "Yes, lateral entry (2nd year direct admission) is available for diploma holders with 60%+ marks.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What CGPA is required for B.Tech admission?",
+    "answer": "You need minimum 45% marks in 10+2 (40% for SC/ST) with Physics, Chemistry, and Mathematics.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "How do I apply for B.Tech at Anurag University?",
+    "answer": "Visit admissions.anurag.edu.in, fill the online form, upload documents, pay fee, and attend counselling.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What documents should I upload during admission?",
+    "answer": "10th and 12th mark sheets, transfer certificate, migration certificate, JEE/EAMCET rank card, photos, and ID proof.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Is JEE mandatory for Anurag University admission?",
+    "answer": "No. TS EAMCET, AP EAMCET, AnuragCET, or JEE Main score are all accepted.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is the counselling process like?",
+    "answer": "After document verification, you attend a counselling session, select branch, and pay fees to confirm admission.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Does Anurag University accept EAMCET rank?",
+    "answer": "Yes, both TS EAMCET and AP EAMCET ranks are accepted for B.Tech admissions.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What programs are available for 2026-27 admissions?",
+    "answer": "B.Tech, MBA, B.Pharm, B.Sc Agriculture, M.Tech, M.Pharm, Ph.D, Nursing, and more.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "How do I get an admission form for MBA?",
+    "answer": "Visit admissions.anurag.edu.in and apply online with your CAT/MAT/XAT/CMAT/TS ICET score.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is the minimum percentage for MBA admission?",
+    "answer": "You need a bachelor's degree in any discipline with minimum 50% marks.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Can NRI students apply to Anurag University?",
+    "answer": "Yes, NRI/foreign students can apply through the international admissions process.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Is there spot admission available?",
+    "answer": "Spot admissions may be available based on seat availability after main counselling rounds.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.7,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "Where is the Anurag University admission office?",
+    "answer": "Venkatapur, Ghatkesar, Medchal-Malkajgiri District, Hyderabad, Telangana 500 088.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is AnuragCET?",
+    "answer": "AnuragCET is Anurag University's own entrance test accepted alongside EAMCET and JEE for admissions.",
+    "chunk_id": "ADM_001",
+    "source": "admissions.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "admissions"
+  },
+  {
+    "question": "What is the B.Tech fee at Anurag University?",
+    "answer": "Fee structure varies by program and year. Visit the official fee structure page or contact the admissions office.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is there an instalment option for fee payment?",
+    "answer": "Yes, fees can typically be paid in instalments. Confirm current policy with the finance office.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What is the hostel fee at Anurag University?",
+    "answer": "Hostel fees include room, food, and amenities. Contact hostel office for current year rates.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Are there any hidden charges beyond tuition?",
+    "answer": "Additional charges may include examination fee, lab fee, library fee, and transport. Check the full fee structure.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Can fees be paid online?",
+    "answer": "Yes, fee payment can be done online through the university portal.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What is the application fee for Anurag University?",
+    "answer": "Application fee is mentioned on the admissions portal at admissions.anurag.edu.in.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is there a fee concession for meritorious students?",
+    "answer": "Yes, scholarships and fee waivers are available for merit and economically weaker students.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What happens if I miss the fee payment deadline?",
+    "answer": "Late payment may attract a fine. Contact the finance department for extensions.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Does the fee include transport?",
+    "answer": "Transport is usually charged separately. Check the transport fee schedule.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "Is fee refundable if I withdraw admission?",
+    "answer": "Refund policy applies as per AICTE and university norms. Contact admissions for details.",
+    "chunk_id": "FEE_001",
+    "source": "fees.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "fees"
+  },
+  {
+    "question": "What scholarships are available at Anurag University?",
+    "answer": "Merit scholarships, management scholarships, SC/ST/OBC scholarships, sports scholarships, and government schemes.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "How do I apply for a scholarship at Anurag University?",
+    "answer": "Apply through the university scholarship portal or the respective government scholarship portal (epass.telangana.gov.in).",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is there a scholarship for students from Telangana?",
+    "answer": "Yes, TS government scholarships including TSMS, fee reimbursement, and Vidya Deevena are available.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "What is the income limit for fee reimbursement scholarship?",
+    "answer": "Fee reimbursement is available for students whose family income is below the government-specified limit.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Can I get a full scholarship at Anurag University?",
+    "answer": "Full scholarships may be available for topper rank holders in EAMCET/JEE or merit-based criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is INSPIRE scholarship applicable at Anurag University?",
+    "answer": "INSPIRE scholarship for science students can be availed if you meet DST criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "What is the sports scholarship at Anurag University?",
+    "answer": "Outstanding sports achievers at state/national level may get fee waivers under the sports scholarship.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "When should I apply for scholarships?",
+    "answer": "Apply at the start of the academic year. Government scholarships have specific deadlines on their portals.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Do I need to renew scholarship every year?",
+    "answer": "Yes, most scholarships require renewal based on academic performance and income criteria.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "Is there a scholarship for girl students?",
+    "answer": "Yes, special scholarships and fee concessions may be available for girl students under government and university schemes.",
+    "chunk_id": "SCH_001",
+    "source": "scholarships.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "scholarships"
+  },
+  {
+    "question": "What is the minimum attendance required at Anurag University?",
+    "answer": "Minimum 75% attendance is required. Students below this are not allowed to appear in semester-end exams.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.98,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "How is CGPA calculated at Anurag University?",
+    "answer": "On a 10-point scale: O(10), A+(9), A(8), B+(7), B(6), C(5). Failing marks get 0 grade points.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What is the passing mark in each subject?",
+    "answer": "You need minimum 40% in each component (internal assessment and semester-end exam) separately.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "When are semester exams held at Anurag University?",
+    "answer": "Odd semester exams in November-December, even semester exams in May-June.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Can I reapply for re-valuation of my answer sheet?",
+    "answer": "Yes, re-valuation facility is available on request after results are declared.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What happens if I fail a subject?",
+    "answer": "Supplementary examinations are held for students who fail. You can reappear to clear backlogs.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "How many internal marks are there?",
+    "answer": "30 marks for internal assessment (two internal exams + assignments), 70 marks for semester-end exam.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Does Anurag University follow CBCS?",
+    "answer": "Yes, Choice-Based Credit System (CBCS) is followed with elective subjects for specialization.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Are industry internships mandatory?",
+    "answer": "Yes, industry internship/project is mandatory as part of the curriculum.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "Does the university have digital library access?",
+    "answer": "Yes, DELNET/INFLIBNET digital library access, Coursera, NPTEL, and a Learning Management System are available.",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What platforms does Anurag use for online learning?",
+    "answer": "Coursera, NPTEL, and the university's own Learning Management System (LMS).",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What is the academic calendar structure?",
+    "answer": "Two semesters per year: odd (July/Aug to Nov/Dec) and even (Jan to May/Jun).",
+    "chunk_id": "ACA_001",
+    "source": "academics.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "academics"
+  },
+  {
+    "question": "What is the highest package offered at Anurag University?",
+    "answer": "The highest CTC varies annually. Check the official placements page for the latest statistics.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Which companies recruit from Anurag University?",
+    "answer": "Major recruiters include TCS, Infosys, Wipro, Cognizant, Capgemini, Amazon, Deloitte, and many more.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does Anurag University have 100% placement?",
+    "answer": "Anurag has a strong placement record with a large number of students placed each year across sectors.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "How do I register for campus placements?",
+    "answer": "Register through the Training and Placement Cell (TPC). Eligibility depends on CGPA and backlogs.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "What is the average salary package at Anurag University?",
+    "answer": "Average CTC varies by department and year. Contact the placement cell for current statistics.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does Anurag University offer internship placements?",
+    "answer": "Yes, the placement cell facilitates internships with partner companies during summer breaks.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Is there any CGPA requirement for sitting in placements?",
+    "answer": "Many companies require minimum 6.0 CGPA and no active backlogs. Requirements vary by recruiter.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "What kind of training is provided before placements?",
+    "answer": "Aptitude training, soft skills, technical workshops, mock interviews, and group discussion sessions.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Can final year students from all branches sit for placements?",
+    "answer": "Yes, placements are open to all eligible final year students across departments.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "Does the university support off-campus placements?",
+    "answer": "Yes, students are supported with job listings, resume assistance, and referral networks for off-campus roles too.",
+    "chunk_id": "PLC_001",
+    "source": "placements.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "placements"
+  },
+  {
+    "question": "What research centers does Anurag University have?",
+    "answer": "Anurag has multiple research centers in areas like AI, agriculture, pharma, civil engineering, and more.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Can undergraduate students participate in research?",
+    "answer": "Yes, UG students can participate in research through projects, internships, and faculty-guided research.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "How do I apply for Ph.D at Anurag University?",
+    "answer": "Apply through the Ph.D admissions process. Entrance test and interview are typically required.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Does Anurag University publish research papers?",
+    "answer": "Yes, faculty and students publish regularly in Scopus, SCI, and UGC-listed journals.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Are there funded research projects at Anurag?",
+    "answer": "Yes, research is funded by DST, AICTE, SERB, and industry collaborations.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "What is the Ph.D stipend at Anurag University?",
+    "answer": "Full-time Ph.D scholars may receive fellowships/stipends. Contact the research office for details.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.75,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "Does Anurag University have any patents?",
+    "answer": "Yes, faculty and students have filed and obtained patents in various domains.",
+    "chunk_id": "RSC_001",
+    "source": "research.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "research"
+  },
+  {
+    "question": "What is the anti-ragging policy at Anurag University?",
+    "answer": "Anurag University has a strict zero-tolerance anti-ragging policy with a dedicated committee and helpline.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What is the dress code at Anurag University?",
+    "answer": "Students must follow the university dress code. Formal/smart casual attire is generally expected in academic areas.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What are the rules for mobile phones on campus?",
+    "answer": "Mobile phone usage is restricted in classrooms and labs. Check the student handbook for full policy.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What happens if a student is caught cheating in exams?",
+    "answer": "Strict action including cancellation of exam, suspension, or rustication as per the examination misconduct policy.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "Is there a grievance redressal system at Anurag?",
+    "answer": "Yes, the university has a student grievance redressal committee for addressing academic and non-academic complaints.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "What is the library policy for borrowing books?",
+    "answer": "Students can borrow books as per library rules. Check library timings and borrowing limits.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "Does Anurag University have an IQAC?",
+    "answer": "Yes, the Internal Quality Assurance Cell (IQAC) ensures quality standards across all university activities.",
+    "chunk_id": "POL_001",
+    "source": "policies.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "policies"
+  },
+  {
+    "question": "Is hostel facility available at Anurag University?",
+    "answer": "Yes, separate hostel facilities are available for boys and girls on campus.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.95,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "What is the hostel fee structure?",
+    "answer": "Hostel fees include room and food charges. Contact the hostel office for current year rates.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Is food provided in the hostel?",
+    "answer": "Yes, mess facility with vegetarian and non-vegetarian options is provided in hostels.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "What are the hostel timings and curfew?",
+    "answer": "Hostels have specific entry/exit timings. Outings require prior permission from the hostel warden.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Are there sports facilities in the hostel campus?",
+    "answer": "Yes, sports courts, gym, and recreational facilities are available within the campus.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "Is wi-fi available in hostels?",
+    "answer": "Yes, wi-fi connectivity is provided in hostel rooms and common areas.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "How do I apply for hostel accommodation?",
+    "answer": "Apply for hostel at the time of admission. Availability is subject to seats. Contact the hostel office.",
+    "chunk_id": "RES_001",
+    "source": "residential-life.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "residential_life"
+  },
+  {
+    "question": "What is Anurag University's phone number?",
+    "answer": "Contact Anurag University at 040-65960000 or visit the contact page for department-specific numbers.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "What is the email address of Anurag University?",
+    "answer": "General inquiries: info@anurag.edu.in. Check the contact page for department-specific emails.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "Where is Anurag University located?",
+    "answer": "Venkatapur, Ghatkesar, Medchal-Malkajgiri District, Hyderabad, Telangana 500 088.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.98,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "How do I reach Anurag University from Hyderabad?",
+    "answer": "Anurag University is ~25 km from Hyderabad city on the Warangal highway. Bus and transport services are available.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "What are the office hours of Anurag University?",
+    "answer": "General office hours are 9:00 AM to 5:00 PM, Monday to Saturday.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "Is there a transport facility from Hyderabad to Anurag University?",
+    "answer": "Yes, university buses operate from various locations in Hyderabad. Contact transport office for routes.",
+    "chunk_id": "CON_001",
+    "source": "contact-us.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "contact_us"
+  },
+  {
+    "question": "What student support services are available at Anurag University?",
+    "answer": "Services include counselling, placement support, library, sports, medical, grievance redressal, and NSS/NCC.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Does Anurag University have a counselling center?",
+    "answer": "Yes, a professional counselling center is available for students needing academic or personal support.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Are there extracurricular activities at Anurag?",
+    "answer": "Yes, clubs for technical, cultural, sports, NSS, NCC, and arts are active on campus.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Is there a medical facility on campus?",
+    "answer": "Yes, a health center/clinic is available on campus for basic medical needs.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "How do I join NSS or NCC at Anurag University?",
+    "answer": "Register during the beginning of the academic year through the student activities office.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Are there student clubs and societies at Anurag?",
+    "answer": "Yes, numerous technical clubs, cultural groups, and sport teams are active throughout the year.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "What programs does the Agriculture department offer?",
+    "answer": "B.Tech and M.Tech programs in Agriculture are offered. Check programs.md for full details.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What is the intake capacity of the Agriculture department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Does Agriculture department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What are the placement opportunities for Agriculture students?",
+    "answer": "Students from Agriculture are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Who are the top recruiters for Agriculture graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Is Agriculture a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Agriculture is a strong choice.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What is the fee for B.Tech in Agriculture?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Are there research opportunities in Agriculture?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Agriculture.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What software/tools are taught in Agriculture?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "Does the Agriculture department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DAG_001",
+    "source": "dept-agriculture.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_agriculture"
+  },
+  {
+    "question": "What programs does the AI & Machine Learning department offer?",
+    "answer": "B.Tech and M.Tech programs in AI & Machine Learning are offered. Check programs.md for full details.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What is the intake capacity of the AI & Machine Learning department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Does AI & Machine Learning department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What are the placement opportunities for AI & Machine Learning students?",
+    "answer": "Students from AI & Machine Learning are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Who are the top recruiters for AI & Machine Learning graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Is AI & Machine Learning a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, AI & Machine Learning is a strong choice.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What is the fee for B.Tech in AI & Machine Learning?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Are there research opportunities in AI & Machine Learning?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in AI & Machine Learning.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What software/tools are taught in AI & Machine Learning?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "Does the AI & Machine Learning department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DAI_001",
+    "source": "dept-aiml.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_aiml"
+  },
+  {
+    "question": "What programs does the Civil Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Civil Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What is the intake capacity of the Civil Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Does Civil Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What are the placement opportunities for Civil Engineering students?",
+    "answer": "Students from Civil Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Who are the top recruiters for Civil Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Is Civil Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Civil Engineering is a strong choice.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What is the fee for B.Tech in Civil Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Are there research opportunities in Civil Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Civil Engineering.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What software/tools are taught in Civil Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "Does the Civil Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCV_001",
+    "source": "dept-civil.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_civil"
+  },
+  {
+    "question": "What programs does the Computer Science & Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Computer Science & Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What is the intake capacity of the Computer Science & Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Does Computer Science & Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What are the placement opportunities for Computer Science & Engineering students?",
+    "answer": "Students from Computer Science & Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Who are the top recruiters for Computer Science & Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Is Computer Science & Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Computer Science & Engineering is a strong choice.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What is the fee for B.Tech in Computer Science & Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Are there research opportunities in Computer Science & Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Computer Science & Engineering.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What software/tools are taught in Computer Science & Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "Does the Computer Science & Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCS_001",
+    "source": "dept-cse.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_cse"
+  },
+  {
+    "question": "What programs does the Electronics & Communication Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Electronics & Communication Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What is the intake capacity of the Electronics & Communication Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Does Electronics & Communication Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What are the placement opportunities for Electronics & Communication Engineering students?",
+    "answer": "Students from Electronics & Communication Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Who are the top recruiters for Electronics & Communication Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Is Electronics & Communication Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Electronics & Communication Engineering is a strong choice.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What is the fee for B.Tech in Electronics & Communication Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Are there research opportunities in Electronics & Communication Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Electronics & Communication Engineering.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What software/tools are taught in Electronics & Communication Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "Does the Electronics & Communication Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DCE_001",
+    "source": "dept-ece.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_ece"
+  },
+  {
+    "question": "What programs does the Electrical & Electronics Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Electrical & Electronics Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What is the intake capacity of the Electrical & Electronics Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Does Electrical & Electronics Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What are the placement opportunities for Electrical & Electronics Engineering students?",
+    "answer": "Students from Electrical & Electronics Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Who are the top recruiters for Electrical & Electronics Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Is Electrical & Electronics Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Electrical & Electronics Engineering is a strong choice.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What is the fee for B.Tech in Electrical & Electronics Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Are there research opportunities in Electrical & Electronics Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Electrical & Electronics Engineering.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What software/tools are taught in Electrical & Electronics Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Does the Electrical & Electronics Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What programs does the Information Technology department offer?",
+    "answer": "B.Tech and M.Tech programs in Information Technology are offered. Check programs.md for full details.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What is the intake capacity of the Information Technology department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Does Information Technology department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What are the placement opportunities for Information Technology students?",
+    "answer": "Students from Information Technology are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Who are the top recruiters for Information Technology graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Is Information Technology a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Information Technology is a strong choice.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What is the fee for B.Tech in Information Technology?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Are there research opportunities in Information Technology?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Information Technology.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What software/tools are taught in Information Technology?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "Does the Information Technology department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DIT_001",
+    "source": "dept-it.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_it"
+  },
+  {
+    "question": "What programs does the Management Studies department offer?",
+    "answer": "B.Tech and M.Tech programs in Management Studies are offered. Check programs.md for full details.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "What is the intake capacity of the Management Studies department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "Does Management Studies department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "What are the placement opportunities for Management Studies students?",
+    "answer": "Students from Management Studies are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "Who are the top recruiters for Management Studies graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "Is Management Studies a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Management Studies is a strong choice.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "What is the fee for B.Tech in Management Studies?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "Are there research opportunities in Management Studies?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Management Studies.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "What software/tools are taught in Management Studies?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "Does the Management Studies department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DMG_001",
+    "source": "dept-management.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_management"
+  },
+  {
+    "question": "What programs does the Mechanical Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Mechanical Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What is the intake capacity of the Mechanical Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Does Mechanical Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What are the placement opportunities for Mechanical Engineering students?",
+    "answer": "Students from Mechanical Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Who are the top recruiters for Mechanical Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Is Mechanical Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Mechanical Engineering is a strong choice.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What is the fee for B.Tech in Mechanical Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Are there research opportunities in Mechanical Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Mechanical Engineering.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What software/tools are taught in Mechanical Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "Does the Mechanical Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DMC_001",
+    "source": "dept-mechanical.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_mechanical"
+  },
+  {
+    "question": "What programs does the Pharmacy department offer?",
+    "answer": "B.Tech and M.Tech programs in Pharmacy are offered. Check programs.md for full details.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What is the intake capacity of the Pharmacy department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Does Pharmacy department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What are the placement opportunities for Pharmacy students?",
+    "answer": "Students from Pharmacy are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Who are the top recruiters for Pharmacy graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Is Pharmacy a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Pharmacy is a strong choice.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What is the fee for B.Tech in Pharmacy?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Are there research opportunities in Pharmacy?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Pharmacy.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "What software/tools are taught in Pharmacy?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_pharmacy"
+  },
+  {
+    "question": "Does the Pharmacy department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DPH_001",
+    "source": "dept-pharmacy.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_pharmacy"
+  }
+]

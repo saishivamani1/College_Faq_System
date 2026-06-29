@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What programs does the Electrical & Electronics Engineering department offer?",
+    "answer": "B.Tech and M.Tech programs in Electrical & Electronics Engineering are offered. Check programs.md for full details.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What is the intake capacity of the Electrical & Electronics Engineering department?",
+    "answer": "Intake varies. Check the department page or admissions office for current year capacity.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Does Electrical & Electronics Engineering department have good labs?",
+    "answer": "Yes, the department has state-of-the-art labs equipped with modern instruments and software.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What are the placement opportunities for Electrical & Electronics Engineering students?",
+    "answer": "Students from Electrical & Electronics Engineering are placed in leading companies. Check the placements page for statistics.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Who are the top recruiters for Electrical & Electronics Engineering graduates?",
+    "answer": "Top recruiters vary by department. Core companies and IT firms recruit from all engineering branches.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Is Electrical & Electronics Engineering a good choice at Anurag University?",
+    "answer": "Yes, with experienced faculty, modern labs, and industry tie-ups, Electrical & Electronics Engineering is a strong choice.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What is the fee for B.Tech in Electrical & Electronics Engineering?",
+    "answer": "Fee for B.Tech programs is as per the university fee structure. Contact admissions for exact amounts.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Are there research opportunities in Electrical & Electronics Engineering?",
+    "answer": "Yes, research projects, funded research, and Ph.D. programs are available in Electrical & Electronics Engineering.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "What software/tools are taught in Electrical & Electronics Engineering?",
+    "answer": "Industry-relevant tools and software are taught. Specifics vary by semester and elective choices.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.8,
+    "language": "English",
+    "category": "dept_eee"
+  },
+  {
+    "question": "Does the Electrical & Electronics Engineering department have industry collaborations?",
+    "answer": "Yes, MoUs with industry partners provide students with internships, projects, and guest lectures.",
+    "chunk_id": "DEE_001",
+    "source": "dept-eee.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "dept_eee"
+  }
+]

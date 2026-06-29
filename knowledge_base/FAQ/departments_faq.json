@@ -1,0 +1,802 @@
+[
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-agriculture.md",
+    "chunk_id": "DEP_DEPT_012",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/agriculture"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-aiml.md",
+    "chunk_id": "DEP_DEPT_013",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/aiml"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-civil.md",
+    "chunk_id": "DEP_DEPT_014",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/civil"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-cse.md",
+    "chunk_id": "DEP_DEPT_015",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/cse"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-ece.md",
+    "chunk_id": "DEP_DEPT_016",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/ece"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-eee.md",
+    "chunk_id": "DEP_DEPT_017",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/eee"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-it.md",
+    "chunk_id": "DEP_DEPT_018",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/it"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-management.md",
+    "chunk_id": "DEP_DEPT_019",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/management"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-mechanical.md",
+    "chunk_id": "DEP_DEPT_020",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/engineering/mechanical"
+  },
+  {
+    "question": "What specializations are offered in the CSE department?",
+    "answer": "CSE offers specializations in Data Science, Cyber Security, AI & ML, along with core computing subjects.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Which labs are available in the CSE department?",
+    "answer": "IBM Lab, Microsoft Technology Lab, Oracle Lab, AWS Lab, Cybersecurity Lab, and Data Science Lab.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What is the placement record of the ECE department?",
+    "answer": "ECE students are placed at top companies including Texas Instruments, Qualcomm, Infosys, and TCS.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What programs does the Department of Management offer?",
+    "answer": "MBA (Business Administration), MBA (Business Analytics), and Ph.D in Management.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does Anurag University have a Pharmacy department?",
+    "answer": "Yes, the School of Pharmacy offers B.Pharm, M.Pharm, and Ph.D programs approved by PCI.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What are the key courses in the AI & ML department?",
+    "answer": "Machine Learning, Deep Learning, NLP, Computer Vision, Data Analytics, and Python for AI.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does the Civil Engineering department offer M.Tech?",
+    "answer": "Yes, M.Tech in Structural Engineering and related disciplines are offered.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What industry partnerships exist in the Mechanical department?",
+    "answer": "ANSYS, AutoCAD, SolidWorks, and various manufacturing industry tie-ups.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "What is the EEE department known for?",
+    "answer": "Power systems, control systems, and renewable energy research with strong industry placements.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  },
+  {
+    "question": "Does the IT department have cloud computing labs?",
+    "answer": "Yes, IT has AWS, Azure, and Google Cloud labs with certification programs.",
+    "source_document": "dept-pharmacy.md",
+    "chunk_id": "DEP_DEPT_021",
+    "category": "Departments",
+    "source_url": "https://www.anurag.edu.in/school/pharmacy"
+  }
+]

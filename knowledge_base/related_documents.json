@@ -1,0 +1,220 @@
+[
+  {
+    "document": "admissions.md",
+    "related_documents": [
+      "fees.md",
+      "scholarships.md",
+      "programs.md",
+      "academics.md",
+      "why-anurag.md"
+    ]
+  },
+  {
+    "document": "fees.md",
+    "related_documents": [
+      "admissions.md",
+      "scholarships.md",
+      "programs.md"
+    ]
+  },
+  {
+    "document": "scholarships.md",
+    "related_documents": [
+      "admissions.md",
+      "fees.md",
+      "why-anurag.md"
+    ]
+  },
+  {
+    "document": "why-anurag.md",
+    "related_documents": [
+      "admissions.md",
+      "accreditations.md",
+      "placements.md",
+      "about-us.md"
+    ]
+  },
+  {
+    "document": "about-us.md",
+    "related_documents": [
+      "academics.md",
+      "accreditations.md",
+      "placements.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "academics.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "accreditations.md",
+      "student-services.md"
+    ]
+  },
+  {
+    "document": "accreditations.md",
+    "related_documents": [
+      "about-us.md",
+      "academics.md",
+      "research.md",
+      "why-anurag.md"
+    ]
+  },
+  {
+    "document": "home.md",
+    "related_documents": [
+      "admissions.md",
+      "programs.md",
+      "placements.md",
+      "about-us.md"
+    ]
+  },
+  {
+    "document": "programs.md",
+    "related_documents": [
+      "admissions.md",
+      "fees.md",
+      "academics.md",
+      "scholarships.md"
+    ]
+  },
+  {
+    "document": "residential-life.md",
+    "related_documents": [
+      "student-services.md",
+      "contact-us.md",
+      "fees.md"
+    ]
+  },
+  {
+    "document": "contact-us.md",
+    "related_documents": [
+      "admissions.md",
+      "student-services.md",
+      "residential-life.md"
+    ]
+  },
+  {
+    "document": "dept-agriculture.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "dept-aiml.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "dept-cse.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "dept-civil.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "dept-cse.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "dept-aiml.md",
+      "dept-it.md",
+      "placements.md"
+    ]
+  },
+  {
+    "document": "dept-ece.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "dept-eee.md",
+      "placements.md"
+    ]
+  },
+  {
+    "document": "dept-eee.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "dept-ece.md",
+      "placements.md"
+    ]
+  },
+  {
+    "document": "dept-it.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "dept-cse.md",
+      "placements.md"
+    ]
+  },
+  {
+    "document": "dept-management.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "placements.md"
+    ]
+  },
+  {
+    "document": "dept-mechanical.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "dept-pharmacy.md",
+    "related_documents": [
+      "programs.md",
+      "admissions.md",
+      "research.md"
+    ]
+  },
+  {
+    "document": "placements.md",
+    "related_documents": [
+      "programs.md",
+      "academics.md",
+      "why-anurag.md",
+      "student-services.md"
+    ]
+  },
+  {
+    "document": "policies.md",
+    "related_documents": [
+      "academics.md",
+      "student-services.md",
+      "residential-life.md",
+      "admissions.md"
+    ]
+  },
+  {
+    "document": "research.md",
+    "related_documents": [
+      "academics.md",
+      "programs.md",
+      "about-us.md",
+      "accreditations.md"
+    ]
+  },
+  {
+    "document": "student-services.md",
+    "related_documents": [
+      "residential-life.md",
+      "academics.md",
+      "contact-us.md",
+      "policies.md"
+    ]
+  }
+]

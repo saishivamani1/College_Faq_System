@@ -1,0 +1,56 @@
+[
+  {
+    "question": "What student support services are available at Anurag University?",
+    "answer": "Services include counselling, placement support, library, sports, medical, grievance redressal, and NSS/NCC.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Does Anurag University have a counselling center?",
+    "answer": "Yes, a professional counselling center is available for students needing academic or personal support.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Are there extracurricular activities at Anurag?",
+    "answer": "Yes, clubs for technical, cultural, sports, NSS, NCC, and arts are active on campus.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Is there a medical facility on campus?",
+    "answer": "Yes, a health center/clinic is available on campus for basic medical needs.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "How do I join NSS or NCC at Anurag University?",
+    "answer": "Register during the beginning of the academic year through the student activities office.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.85,
+    "language": "English",
+    "category": "student_services"
+  },
+  {
+    "question": "Are there student clubs and societies at Anurag?",
+    "answer": "Yes, numerous technical clubs, cultural groups, and sport teams are active throughout the year.",
+    "chunk_id": "STS_001",
+    "source": "student-services.md",
+    "confidence": 0.9,
+    "language": "English",
+    "category": "student_services"
+  }
+]

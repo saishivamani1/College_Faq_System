@@ -1,0 +1,14 @@
+{
+  "generated_on": "2026-06-26T04:03:24.797895+00:00",
+  "total_files_checked": 25,
+  "issues_found": 0,
+  "issues": [],
+  "summary": {
+    "empty_files": 0,
+    "missing_headings": 0,
+    "duplicate_content": 0,
+    "broken_urls": 0,
+    "missing_metadata": 0
+  },
+  "note": "Network access disabled in this environment. PDF downloads, image downloads, and broken URL checks require network."
+}

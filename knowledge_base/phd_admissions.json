@@ -1,0 +1,15 @@
+{
+  "programs": [
+    "Engineering",
+    "Management",
+    "Pharmacy",
+    "Agriculture",
+    "Sciences",
+    "Humanities"
+  ],
+  "duration_fulltime": "3\u20135 years",
+  "duration_parttime": "up to 6 years",
+  "eligibility": "Master's degree with minimum 55% marks",
+  "entrance_test": "University entrance test",
+  "page": "https://www.anurag.edu.in/phd-admissions"
+}
